@@ -1,0 +1,43 @@
+{
+  "language": "bambara",
+  "display_name": "Bambara (Bamanankan)",
+  "alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "ɛ",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "ɲ",
+    "ŋ",
+    "o",
+    "ɔ",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "w",
+    "y",
+    "z"
+  ],
+  "vowels": ["a", "e", "ɛ", "i", "o", "ɔ", "u"],
+  "digraphs": [],
+  "allowed_diacritics": ["\u0300", "\u0301", "\u0302", "\u0303", "\u030c"],
+  "ascii_fallbacks": {
+    "ny": "ɲ",
+    "ng": "ŋ",
+    "e'": "ɛ",
+    "o'": "ɔ"
+  },
+  "syllable_patterns": ["V", "CV", "CVV", "CVN"]
+}
