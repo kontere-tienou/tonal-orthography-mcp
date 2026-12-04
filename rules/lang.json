@@ -1,0 +1,13 @@
+{
+  "language": "nom_interne",
+  "display_name": "Nom affiché",
+  "alphabet": ["a", "b", "c", "..."],
+  "vowels": ["a", "e", "ɛ", "i", "o", "ɔ", "u"],
+  "digraphs": ["gb", "kp", "ny", "..."],
+  "allowed_diacritics": ["\u0300", "\u0301", "\u0304"],
+  "ascii_fallbacks": {
+    "ny": "ɲ",
+    "e'": "ɛ",
+    "o'": "ɔ"
+  }
+}

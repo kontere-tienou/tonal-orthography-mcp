@@ -1,8 +1,11 @@
 pyproject.toml
+src/__init__.py
 src/engine.py
 src/server.py
 tests/test_engine.py
+tests/test_mcp_client.py
 tonal_orthography_mcp.egg-info/PKG-INFO
 tonal_orthography_mcp.egg-info/SOURCES.txt
 tonal_orthography_mcp.egg-info/dependency_links.txt
+tonal_orthography_mcp.egg-info/requires.txt
 tonal_orthography_mcp.egg-info/top_level.txt
