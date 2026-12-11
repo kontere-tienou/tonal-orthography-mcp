@@ -1,131 +1,92 @@
 # 🗺️ Feuille de route — tonal-orthography-mcp
 
-**Objectif :** Fournir un serveur MCP robuste pour la normalisation, validation, segmentation et audit tonal des langues africaines à écriture latine (konabéré, bambara, etc.), utilisable par n'importe quel agent IA (Codex, Claude Desktop, Cursor...).
+**Objectif :** donner à n'importe quel agent IA (Claude, Gemini, Codex, Cursor…) des outils
+déterministes pour écrire juste les langues tonales africaines, et le prouver.
+
+**Place dans l'écosystème :**
+
+```text
+KURUKAN       vision : infrastructure de données, connaissances et contexte pour l'IA en Afrique (en conception)
+  ├── DANÈ    référence communautaire du konabéré ; autorité du pack konabere.json
+  └── tonal-orthography-mcp
+              outil générique, un pack de règles par langue ; chaque réponse porte sa provenance
+```
+
+Le MCP vérifie la **forme écrite** (lettres, tons, syllabes), pas la vérité du contenu :
+une sortie validée par l'outil n'est pas une connaissance validée.
 
 ---
 
-## ✅ Phase 0 — Bootstrap & Corrections Critiques (Terminé)
+## ✅ Phase 0 — Bootstrap (terminé)
 
-_Cette phase a permis de faire fonctionner le projet de zéro, en résolvant les blocages d'environnement et les bugs logiques majeurs._
+- Serveur FastMCP en Streamable HTTP, testé avec MCP Inspector et Codex CLI.
+- Tokenisation et validation Unicode corrigées (marques combinantes, clusters NFD).
 
-- [x] **Environnement & Venv**
-  - Résolution du blocage `pytest` non reconnu (utilisation de `python -m pytest`).
-  - Prise de conscience du faux positif d'activation du venv.
-  - Résolution de l'erreur `ModuleNotFoundError: No module named 'src'` (via `python -m src.server`).
+## ✅ Phase 1 — Robustesse (terminé)
 
-- [x] **Corrections Logiques (Bugs révélés par les tests)**
-  - **Bug 1 (Tokenisation Unicode)** : La regex `\w+` coupait les mots sur les accents combinants (ex: `ɔ̀`). Corrigé avec `_WORD_RE` incluant les plages U+0300–U+036F.
-  - **Bug 2 (Validation Unicode)** : La validation caractère par caractère rejetait les clusters (lettre + accent combinant). Corrigé en itérant sur les clusters NFD complets.
+- Gestion d'erreurs (langue inconnue, taille maximale).
+- Audit tonal aligné par similarité, mots manquants et surnuméraires.
+- Packaging (`pyproject.toml`), README, smoke test.
 
-- [x] **Validation de l'intégration**
-  - Serveur FastMCP lancé en HTTP (`http://127.0.0.1:8000/mcp`).
-  - Connexion réussie avec MCP Inspector (Streamable HTTP).
-  - Connexion réussie avec Codex CLI (appels automatiques des tools).
+## ✅ Phase 2 — Alignement sur DANÈ (terminé, déc. 2026)
 
----
+- `rules/konabere.json` suit la convention DANÈ : 30 lettres (ɩ, ʋ, ŋm), tons á / à / ǎ / â,
+  ton moyen sans marque, ni tilde ni macron, lettres sosies (ı → ɩ).
+- Raccourcis de saisie DANÈ sur les formes isolées (`hu'-n` → `húún`).
+- `validate_characters` en mode `text` (phrases) et `form` (même verdict que DANÈ).
+- Audit des tons voyelle par voyelle.
+- Cas de test partagés avec DANÈ (`tests/data/dane_cases.json`) ; 164 phrases attestées
+  d'Iga Jama (CC BY 4.0) validées sans erreur.
+- Benchmark refait sur données réelles ; `--dry-run` honnête.
+- Provenance dans chaque réponse : outil, version, pack de règles et sa source.
 
-## ✅ Phase 1 — Robustesse & Qualité de l'Audit (Terminé)
+## 🚧 Phase 3 — Soumission AGENT STACK 48 (13 déc. 2026, 15h00 GMT)
 
-_Cette phase visait à sécuriser le code existant et à améliorer la pertinence linguistique des réponses._
+- [ ] Fusionner `feat/dane-alignment` dans `main`.
+- [ ] Lancer le benchmark Gemini 2.5 Flash avec et sans MCP ; publier `benchmark/results/`.
+- [ ] Ajouter une `LICENSE`.
+- [ ] Fiche lablab : description, technologies, vidéo, slides (PDF), lien du dépôt.
 
-- [x] **Tests de non-régression** (dans `tests/test_engine.py`)
-  - 10 tests au total (4 fonctionnels + 6 de non-régression).
-  - Couverture des limites de taille (`MAX_TEXT_LEN`) et des langues inconnues.
+## 🔜 Phase 4 — Qualité et intégration continue
 
-- [x] **Gestion d'erreurs**
-  - Message d'erreur explicite pour les langues non supportées.
-  - Limite de taille (50 000 caractères) vérifiée dans chaque fonction pour éviter les timeouts.
+- [ ] GitHub Actions : `pytest`, `ruff`, `mypy`, smoke test avec serveur en arrière-plan.
+- [ ] Synchronisation automatique des cas de test avec DANÈ (détecter toute divergence).
+- [ ] Transport stdio en plus de Streamable HTTP.
+- [ ] Règles contextuelles (fongbe : apostrophe de ton vs fallback `o'`).
 
-- [x] **Amélioration de `audit_tonal_consistency`**
-  - Alignement des mots par similarité (`SequenceMatcher`) au lieu d'un simple index, tolérant aux variations d'ordre.
-  - Identification précise des tons perdus (`expected_tones`, `actual_tones`, `lost_tones` → `["haut", "bas", ...]`).
-  - Détection des mots manquants (`missing_words`) et surnuméraires (`extra_words`).
+## 🔜 Phase 5 — Konabéré avec DANÈ
 
-- [x] **Packaging & Documentation**
-  - Création de `pyproject.toml` (installation éditable, dépendances de dev).
-  - Création du `README.md` (installation, lancement, exemples d'appels, ajout de langue).
-  - Création du script de smoke test (`scripts/smoke_test.py`).
+- [ ] Benchmark tonal sur des mots **validés par un locuteur** dans DANÈ (quand ils existent).
+- [ ] Le portail de collecte de DANÈ vérifie les saisies via le MCP.
+- [ ] Outil `suggest_corrections` (à partir du lexique DANÈ, ɛ ≠ e, ɩ ≠ i jamais confondues).
+- [ ] Points ouverts de la convention (ton sur ŋ final, downstep, tons dans les phrases),
+      après décision de l'atelier des locuteurs.
 
----
+## 🔮 Phase 6 — Première brique de KURUKAN
 
-## 🚧 Phase 2 — Industrialisation & Intégration Continue (À faire)
+- [ ] Réponses conformes au modèle KURUKAN : TRANSFORMATION (normalisation, segmentation),
+      DERIVED DATA (le texte normalisé ne remplace jamais l'original), VERIFICATION (validation, audit).
+- [ ] Bambara (bamanankan) : passer le pack d'expérimental à validé, avec des locuteurs et
+      une source de référence (cas d'étude KURUKAN).
+- [ ] Autres langues tonales, chacune avec son autorité (communauté, institution) déclarée
+      dans le pack.
 
-_Objectif : Rendre le projet maintenable sur le long terme et intégrable dans des pipelines de développement._
+## 🔮 Phase 7 — Distribution
 
-- [ ] **CI / CD (GitHub Actions)**
-  - Créer `.github/workflows/ci.yml`.
-  - Lancer `pytest`, `ruff check`, et `mypy` sur chaque push/PR.
-  - Matrice de test (Python 3.11, 3.12).
-
-- [ ] **Qualité du code**
-  - Formater le code avec `ruff format`.
-  - Vérifier les types avec `mypy` (corriger les éventuelles erreurs).
-  - Ajouter des docstrings complètes sur toutes les fonctions publiques.
-
-- [ ] **Smoke test automatisé**
-  - Intégrer `scripts/smoke_test.py` dans le workflow CI (démarrer le serveur en arrière-plan, exécuter le test, arrêter le serveur).
-
----
-
-## 🚀 Phase 3 — Extensibilité & Richesse Fonctionnelle (À faire)
-
-_Objectif : Passer d'un outil spécifique au konabéré à une plateforme généraliste pour les langues tonales africaines._
-
-- [ ] **Multi-langues**
-  - Créer `rules/bambara.json` (ou autre langue cible).
-  - Documenter le schéma JSON des règles (alphabet, digraphes, tons, fallbacks).
-  - Tester que le serveur charge plusieurs langues sans conflit.
-
-- [ ] **Nouveaux Tools MCP**
-  - `detect_language(text)` : Détection automatique de la langue en fonction des caractères.
-  - `compare_orthographies(text_a, text_b, language)` : Diff plus fin que l'audit tonal (par exemple, orthographe vs phonétique).
-  - `suggest_corrections(text, language)` : Suggestions de correction basées sur les règles d'alphabet et de fallbacks.
-  - `export_to_ipa(text, language)` : Conversion vers l'Alphabet Phonétique International (si les correspondances sont connues).
-
-- [ ] **Amélioration de la segmentation syllabique**
-  - Gérer les diphtongues complexes (`ai`, `au`, `ei`, `ou`).
-  - Gérer les groupes consonantiques non standards.
-  - Gérer les nasales syllabiques (`m̩`, `n̩`).
-  - Option de style de syllabation (`cv`, `cvc`, `maximal_onset`).
-
-- [ ] **Normalisation contextuelle**
-  - Permettre des règles de remplacement qui dépendent du contexte (début de mot, fin de mot, entre voyelles).
-  - Trier les règles de manière déterministe en cas d'égalité de longueur.
+- [ ] PyPI (`pip install tonal-orthography-mcp`) et registre MCP.
+- [ ] Petit éditeur web qui surligne les erreurs en temps réel.
+- [ ] `CONTRIBUTING.md` : comment ajouter une langue avec ses locuteurs.
 
 ---
 
-## 🔮 Phase 4 — Distribution & Collaboration (Vision)
+## 📊 Tableau de bord
 
-_Objectif : Permettre à d'autres développeurs ou linguistes d'utiliser et de contribuer au projet._
-
-- [ ] **Publication**
-  - Publier sur PyPI (`pip install tonal-orthography-mcp`).
-  - Publier sur le registre MCP (si un registre officiel existe).
-  - Ajouter un `LICENSE` (MIT ou CC-BY-SA).
-
-- [ ] **Interface Utilisateur**
-  - Créer un petit frontend web (ou CLI) pour tester les tools sans passer par MCP Inspector ou Codex.
-  - Ajouter un éditeur avec surlignage des erreurs orthographiques en temps réel (basé sur `validate_characters`).
-
-- [ ] **Communauté**
-  - Ouvrir le projet aux contributions (CONTRIBUTING.md).
-  - Ajouter des exemples concrets d'utilisation pour les linguistes et les développeurs d'IA.
-  - Documenter la procédure d'ajout de nouvelles langues avec des locuteurs natifs.
-
----
-
-## 📊 Tableau de bord de progression
-
-| Phase                       | Statut     | Tests | Fonctionnalités                |
-| --------------------------- | ---------- | ----- | ------------------------------ |
-| **Phase 0** (Bootstrap)     | ✅ Terminé | 4/4   | 4 tools de base                |
-| **Phase 1** (Robustesse)    | ✅ Terminé | 10/10 | Audit amélioré, packaging, doc |
-| **Phase 2** (CI/CD)         | ⏳ À faire | —     | Workflows GitHub               |
-| **Phase 3** (Extensibilité) | ⏳ À faire | —     | Multi-langues, nouveaux tools  |
-| **Phase 4** (Distribution)  | 🔮 Vision  | —     | PyPI, UI, communauté           |
-
----
-
-## 🎯 Prochaine action immédiate
-
-**Lancer `python -m pytest -v` et `python scripts/smoke_test.py` pour confirmer que tout est vert, puis attaquer la Phase 2 (CI/CD) avec le workflow GitHub Actions.**
+| Phase | Statut | Tests |
+|---|---|---|
+| 0–1 Bootstrap, robustesse | ✅ | — |
+| 2 Alignement DANÈ | ✅ | 60 passent |
+| 3 Soumission hackathon | 🚧 | — |
+| 4 Qualité / CI | 🔜 | — |
+| 5 Konabéré avec DANÈ | 🔜 | — |
+| 6 Brique KURUKAN | 🔮 | — |
+| 7 Distribution | 🔮 | — |

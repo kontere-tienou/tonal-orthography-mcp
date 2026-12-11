@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tonal-orthography-mcp"
-version = "0.1.0"
+version = "0.2.0"
 description = "Serveur MCP pour la normalisation, validation et audit des orthographes tonales africaines"
 readme = "README.md"
 requires-python = ">=3.10"

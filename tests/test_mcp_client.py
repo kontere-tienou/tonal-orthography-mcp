@@ -35,3 +35,14 @@ async def test_tool_calls_konabere():
             {"source_text": "húún", "generated_text": "huun", "language": "konabere"},
         )
         assert r.data["tonal_drifts"][0]["lost_tones"] == ["haut", "haut"]
+
+
+@pytest.mark.asyncio
+async def test_results_carry_provenance():
+    async with Client(mcp) as client:
+        r = await client.call_tool("validate_characters", {"text": "saa", "language": "konabere"})
+    prov = r.data["provenance"]
+    assert prov["tool"] == "validate_characters"
+    assert prov["rule_pack"] == "konabere"
+    assert "DANÈ" in prov["rule_pack_source"]
+    assert prov["tool_version"]
