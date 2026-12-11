@@ -1,0 +1,3557 @@
+{
+  "mode": "dry-run (no LLM)",
+  "summary": {
+    "letters": {
+      "cases": 164,
+      "char_accuracy": {
+        "baseline": 77.31,
+        "with_mcp": 77.31
+      },
+      "exact": {
+        "baseline": 0.0,
+        "with_mcp": 0.0
+      },
+      "valid": {
+        "baseline": 100.0,
+        "with_mcp": 100.0
+      }
+    },
+    "tones": {
+      "cases": 12,
+      "char_accuracy": {
+        "baseline": 30.9,
+        "with_mcp": 100.0
+      },
+      "exact": {
+        "baseline": 16.7,
+        "with_mcp": 100.0
+      },
+      "valid": {
+        "baseline": 16.7,
+        "with_mcp": 100.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "task": "letters",
+      "id": "P1",
+      "source": "Iga Jama, p. 2, proverbe n° 1",
+      "input": "Í ja sigi ja funu di siri nyang ma í ni tuo ta nyieen.",
+      "reference": "Ɩ́ ja sɩgɩ ja fʋnʋ di siri ɲaŋ ma ɩ́ nɩ tʋɔ ta ɲieen.",
+      "baseline_out": "Í ja sigi ja funu di siri nyang ma í ni tuo ta nyieen.",
+      "with_mcp_out": "Í ja sigi ja funu di siri nyang ma í ni tuo ta nyieen.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 67.92,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 67.92,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P2",
+      "source": "Iga Jama, p. 2, proverbe n° 2",
+      "input": "Í ja d'í labi soni kuru ma, í ja n'í ta, dang gberee í ni ta; í ja m'i ta, í ni tuo ta dang gberee í ni bee.",
+      "reference": "Ɩ́ ja d'ɩ́ labɩ sɔnɩ kʋrʋ ma, ɩ́ ja n'ɩ́ ta, daŋ gbɛrɛɛ ɩ́ nɩ ta; ɩ́ ja m'ɩ ta, ɩ́ nɩ tʋɔ ta daŋ gbɛrɛɛ ɩ́ nɩ bɛɛ.",
+      "baseline_out": "Í ja d'í labi soni kuru ma, í ja n'í ta, dang gberee í ni ta; í ja m'i ta, í ni tuo ta dang gberee í ni bee.",
+      "with_mcp_out": "Í ja d'í labi soni kuru ma, í ja n'í ta, dang gberee í ni ta; í ja m'i ta, í ni tuo ta dang gberee í ni bee.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 65.79,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 65.79,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P3",
+      "source": "Iga Jama, p. 2, proverbe n° 3",
+      "input": "Ngma dang ni jia turumaalu ma ni sogi naa í'í bi ma nu.",
+      "reference": "Ŋma daŋ nɩ jɩa tʋrʋmaalʋ ma nɩ sɔgɩ naa ɩ́'ɩ́ bi ma nʋ.",
+      "baseline_out": "Ngma dang ni jia turumaalu ma ni sogi naa í'í bi ma nu.",
+      "with_mcp_out": "Ngma dang ni jia turumaalu ma ni sogi naa í'í bi ma nu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 69.09,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 69.09,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P4",
+      "source": "Iga Jama, p. 2, proverbe n° 4",
+      "input": "Sung ma mang wele (wure) kakaa di í you n'a wuo ma kuokuo ko.",
+      "reference": "Suŋ ma maŋ wɛlɛ (wʋrɛ) kakaa di ɩ́ you n'a wʋɔ ma kʋɔkʋɔ ko.",
+      "baseline_out": "Sung ma mang wele (wure) kakaa di í you n'a wuo ma kuokuo ko.",
+      "with_mcp_out": "Sung ma mang wele (wure) kakaa di í you n'a wuo ma kuokuo ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 73.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 73.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P5",
+      "source": "Iga Jama, p. 2, proverbe n° 5",
+      "input": "Kuru digi kuuu, siin m'a boo kou.",
+      "reference": "Kʋrʋ digi kuuu, sɩɩn m'a bɔɔ kou.",
+      "baseline_out": "Kuru digi kuuu, siin m'a boo kou.",
+      "with_mcp_out": "Kuru digi kuuu, siin m'a boo kou.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 81.82,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 81.82,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P6",
+      "source": "Iga Jama, p. 2, proverbe n° 6",
+      "input": "Boo n'i kiri pagi ma tiee ko, naa n'i kiri pagi ni tiee.",
+      "reference": "Bɔɔ n'ɩ kiri pagɩ ma tɩɛɛ ko, naa n'ɩ kiri pagɩ nɩ tɩɛɛ.",
+      "baseline_out": "Boo n'i kiri pagi ma tiee ko, naa n'i kiri pagi ni tiee.",
+      "with_mcp_out": "Boo n'i kiri pagi ma tiee ko, naa n'i kiri pagi ni tiee.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.79,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.79,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P7",
+      "source": "Iga Jama, p. 3, proverbe n° 7",
+      "input": "Fuu ma sii ni juo kulu ma ko.",
+      "reference": "Fuu ma sɩɩ nɩ jʋɔ kulu ma ko.",
+      "baseline_out": "Fuu ma sii ni juo kulu ma ko.",
+      "with_mcp_out": "Fuu ma sii ni juo kulu ma ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.76,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.76,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P8",
+      "source": "Iga Jama, p. 3, proverbe n° 8",
+      "input": "Kenee ma boo nyine kama lagi di ko.",
+      "reference": "Kɛnɛɛ ma bɔɔ ɲine kama lagɩ di ko.",
+      "baseline_out": "Kenee ma boo nyine kama lagi di ko.",
+      "with_mcp_out": "Kenee ma boo nyine kama lagi di ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.47,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.47,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P9",
+      "source": "Iga Jama, p. 3, proverbe n° 9",
+      "input": "Suu taali ma kuun pagi ko.",
+      "reference": "Sʋʋ taalɩ ma kuun pagɩ ko.",
+      "baseline_out": "Suu taali ma kuun pagi ko.",
+      "with_mcp_out": "Suu taali ma kuun pagi ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.62,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.62,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P10",
+      "source": "Iga Jama, p. 3, proverbe n° 10",
+      "input": "Mani nuu taali ni tie dugo tuu.",
+      "reference": "Manɩ nʋʋ taalɩ nɩ tɩɛ dugo tʋʋ.",
+      "baseline_out": "Mani nuu taali ni tie dugo tuu.",
+      "with_mcp_out": "Mani nuu taali ni tie dugo tuu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 70.97,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 70.97,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P11",
+      "source": "Iga Jama, p. 3, proverbe n° 11",
+      "input": "Wiri ja d'a nyien, í tuo t'a teii ni kuru boosogi ko.",
+      "reference": "Wiri ja d'a ɲien, ɩ́ tʋɔ t'a teii nɩ kʋrʋ bɔɔsɔgɩ ko.",
+      "baseline_out": "Wiri ja d'a nyien, í tuo t'a teii ni kuru boosogi ko.",
+      "with_mcp_out": "Wiri ja d'a nyien, í tuo t'a teii ni kuru boosogi ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.47,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.47,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P12",
+      "source": "Iga Jama, p. 3, proverbe n° 12",
+      "input": "Sugu ja ngmene, wuro piri.",
+      "reference": "Sʋgʋ ja ŋmɛnɛ, wuro piri.",
+      "baseline_out": "Sugu ja ngmene, wuro piri.",
+      "with_mcp_out": "Sugu ja ngmene, wuro piri.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P13",
+      "source": "Iga Jama, p. 4, proverbe n° 13",
+      "input": "Kakirite ni nani piri wiki a suulu nyie m'i kou a nyunu di ko.",
+      "reference": "Kakirite nɩ nanɩ piri wiki a sʋʋlʋ ɲɩɛ m'ɩ kou a ɲʋnʋ di ko.",
+      "baseline_out": "Kakirite ni nani piri wiki a suulu nyie m'i kou a nyunu di ko.",
+      "with_mcp_out": "Kakirite ni nani piri wiki a suulu nyie m'i kou a nyunu di ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P14",
+      "source": "Iga Jama, p. 4, proverbe n° 14",
+      "input": "Wuro ni samian jinama ti dee tuo.",
+      "reference": "Wuro nɩ samɩan jinama ti dɛɛ tʋɔ.",
+      "baseline_out": "Wuro ni samian jinama ti dee tuo.",
+      "with_mcp_out": "Wuro ni samian jinama ti dee tuo.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 81.82,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 81.82,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P15",
+      "source": "Iga Jama, p. 4, proverbe n° 15",
+      "input": "Jakpia kiri na ngmene dang ma gbei jaa ko bari a'a jo kaa ko.",
+      "reference": "Jakpɩa kiri na ŋmɛnɛ daŋ ma gbei jaa ko barɩ a'a jo kaa ko.",
+      "baseline_out": "Jakpia kiri na ngmene dang ma gbei jaa ko bari a'a jo kaa ko.",
+      "with_mcp_out": "Jakpia kiri na ngmene dang ma gbei jaa ko bari a'a jo kaa ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.44,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.44,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P16",
+      "source": "Iga Jama, p. 4, proverbe n° 16",
+      "input": "Jakama you duu tie dee, kpasiina saa ni nyimi funu.",
+      "reference": "Jakama you dʋʋ tɩɛ dɛɛ, kpasɩɩna saa nɩ ɲimi fʋnʋ.",
+      "baseline_out": "Jakama you duu tie dee, kpasiina saa ni nyimi funu.",
+      "with_mcp_out": "Jakama you duu tie dee, kpasiina saa ni nyimi funu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P17",
+      "source": "Iga Jama, p. 4, proverbe n° 17",
+      "input": "Sii juoma deeme ni son koo baawa.",
+      "reference": "Sɩɩ jʋɔma dɛɛmɛ nɩ sɔn kɔɔ baawa.",
+      "baseline_out": "Sii juoma deeme ni son koo baawa.",
+      "with_mcp_out": "Sii juoma deeme ni son koo baawa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P18",
+      "source": "Iga Jama, p. 5, proverbe n° 18",
+      "input": "Tugodenu ja ma yibe baraa, a'a son ngmene ko.",
+      "reference": "Tʋgɔdɛnʋ ja ma yibe baraa, a'a sɔn ŋmɛnɛ ko.",
+      "baseline_out": "Tugodenu ja ma yibe baraa, a'a son ngmene ko.",
+      "with_mcp_out": "Tugodenu ja ma yibe baraa, a'a son ngmene ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 79.55,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 79.55,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P19",
+      "source": "Iga Jama, p. 5, proverbe n° 19",
+      "input": "Kakiri fuon pang.",
+      "reference": "Kakiri fʋɔn paŋ.",
+      "baseline_out": "Kakiri fuon pang.",
+      "with_mcp_out": "Kakiri fuon pang.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P20",
+      "source": "Iga Jama, p. 5, proverbe n° 20",
+      "input": "Kpia ja ma bee jotaba di, a'a tuo ta josire pila ni tiee ko.",
+      "reference": "Kpɩa ja ma bɛɛ jotaba di, a'a tʋɔ ta josire pɩla nɩ tɩɛɛ ko.",
+      "baseline_out": "Kpia ja ma bee jotaba di, a'a tuo ta josire pila ni tiee ko.",
+      "with_mcp_out": "Kpia ja ma bee jotaba di, a'a tuo ta josire pila ni tiee ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P21",
+      "source": "Iga Jama, p. 5, proverbe n° 21",
+      "input": "Wuru koo dee, jijuma ma a kou.",
+      "reference": "Wuru kɔɔ dɛɛ, jijuma ma a kou.",
+      "baseline_out": "Wuru koo dee, jijuma ma a kou.",
+      "with_mcp_out": "Wuru koo dee, jijuma ma a kou.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P22",
+      "source": "Iga Jama, p. 5, proverbe n° 22",
+      "input": "Suu ma dee ngma sii wa, kiri n'a you.",
+      "reference": "Sʋʋ ma dɛɛ ŋma sii wa, kiri n'a you.",
+      "baseline_out": "Suu ma dee ngma sii wa, kiri n'a you.",
+      "with_mcp_out": "Suu ma dee ngma sii wa, kiri n'a you.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P23",
+      "source": "Iga Jama, p. 5, proverbe n° 23",
+      "input": "Í ja nyiin ja tuosa you ngma see, í tuo t'a lou ma kpana we.",
+      "reference": "Ɩ́ ja ɲɩɩn ja tʋɔsa you ŋma sɛɛ, ɩ́ tʋɔ t'a lou ma kpana wɛ.",
+      "baseline_out": "Í ja nyiin ja tuosa you ngma see, í tuo t'a lou ma kpana we.",
+      "with_mcp_out": "Í ja nyiin ja tuosa you ngma see, í tuo t'a lou ma kpana we.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P24",
+      "source": "Iga Jama, p. 6, proverbe n° 24",
+      "input": "Sigi nyunu tie ti kpali na, a d'i ma kakaa.",
+      "reference": "Sɩgɩ ɲʋnʋ tɩɛ ti kpalɩ na, a d'ɩ ma kakaa.",
+      "baseline_out": "Sigi nyunu tie ti kpali na, a d'i ma kakaa.",
+      "with_mcp_out": "Sigi nyunu tie ti kpali na, a d'i ma kakaa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.19,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.19,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P25",
+      "source": "Iga Jama, p. 6, proverbe n° 25",
+      "input": "Kakiri ni dugo beni kping.",
+      "reference": "Kakiri nɩ dugo bɛnɩ kpiŋ.",
+      "baseline_out": "Kakiri ni dugo beni kping.",
+      "with_mcp_out": "Kakiri ni dugo beni kping.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P26",
+      "source": "Iga Jama, p. 6, proverbe n° 26",
+      "input": "Í ja sigi ja kpaa naa telee tee bee mili ma ti ang na ko.",
+      "reference": "Ɩ́ ja sɩgɩ ja kpaa naa telee tee bɛɛ mili ma ti aŋ na ko.",
+      "baseline_out": "Í ja sigi ja kpaa naa telee tee bee mili ma ti ang na ko.",
+      "with_mcp_out": "Í ja sigi ja kpaa naa telee tee bee mili ma ti ang na ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 85.96,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 85.96,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P27",
+      "source": "Iga Jama, p. 6, proverbe n° 27",
+      "input": "Sung m'i suru di faa song i kataa kuu faa dang na ko.",
+      "reference": "Suŋ m'ɩ sʋrʋ di faa sɔŋ ɩ kataa kuu faa daŋ na ko.",
+      "baseline_out": "Sung m'i suru di faa song i kataa kuu faa dang na ko.",
+      "with_mcp_out": "Sung m'i suru di faa song i kataa kuu faa dang na ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 78.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 78.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P28",
+      "source": "Iga Jama, p. 6, proverbe n° 28",
+      "input": "Sung ma nyaa jaa ko, í you ni sanfa yire funu.",
+      "reference": "Suŋ ma ɲaa jaa ko, ɩ́ you nɩ sanfa yire fʋnʋ.",
+      "baseline_out": "Sung ma nyaa jaa ko, í you ni sanfa yire funu.",
+      "with_mcp_out": "Sung ma nyaa jaa ko, í you ni sanfa yire funu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P29",
+      "source": "Iga Jama, p. 7, proverbe n° 29",
+      "input": "Batii na i sung doo koli neme nu i na doo kolinong nu.",
+      "reference": "Batii na ɩ suŋ dɔɔ kɔlɩ nɛmɛ nʋ ɩ na dɔɔ kɔlɩnɔŋ nʋ.",
+      "baseline_out": "Batii na i sung doo koli neme nu i na doo kolinong nu.",
+      "with_mcp_out": "Batii na i sung doo koli neme nu i na doo kolinong nu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 63.46,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 63.46,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P30",
+      "source": "Iga Jama, p. 7, proverbe n° 30",
+      "input": "Ngma dang tie jia ni Kadali di, a d'i k'i n'i bee í kpeen wie ko.",
+      "reference": "Ŋma daŋ tɩɛ jɩa nɩ Kadalɩ di, a d'ɩ k'ɩ n'ɩ bɛɛ ɩ́ kpɛɛn wie ko.",
+      "baseline_out": "Ngma dang tie jia ni Kadali di, a d'i k'i n'i bee í kpeen wie ko.",
+      "with_mcp_out": "Ngma dang tie jia ni Kadali di, a d'i k'i n'i bee í kpeen wie ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.88,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.88,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P31",
+      "source": "Iga Jama, p. 7, proverbe n° 31",
+      "input": "Magi pila ma laari fie jia sung taali ta ko.",
+      "reference": "Magɩ pɩla ma laarɩ fɩɛ jɩa suŋ taalɩ ta ko.",
+      "baseline_out": "Magi pila ma laari fie jia sung taali ta ko.",
+      "with_mcp_out": "Magi pila ma laari fie jia sung taali ta ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 79.07,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 79.07,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P32",
+      "source": "Iga Jama, p. 7, proverbe n° 32",
+      "input": "Kpii m'a ka nyime kpii kpire.",
+      "reference": "Kpɩɩ m'a ka ɲɩmɛ kpɩɩ kpire.",
+      "baseline_out": "Kpii m'a ka nyime kpii kpire.",
+      "with_mcp_out": "Kpii m'a ka nyime kpii kpire.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P33",
+      "source": "Iga Jama, p. 7, proverbe n° 33",
+      "input": "Nyang ma tene a ka biennee kuu ko.",
+      "reference": "Ɲaŋ ma tɛnɛ a ka bɩɛnnɛɛ kuu ko.",
+      "baseline_out": "Nyang ma tene a ka biennee kuu ko.",
+      "with_mcp_out": "Nyang ma tene a ka biennee kuu ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 68.75,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 68.75,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P34",
+      "source": "Iga Jama, p. 7, proverbe n° 34",
+      "input": "Sung ma wii nani duu ko.",
+      "reference": "Suŋ ma wɩɩ nanɩ dʋʋ ko.",
+      "baseline_out": "Sung ma wii nani duu ko.",
+      "with_mcp_out": "Sung ma wii nani duu ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 69.57,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 69.57,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P35",
+      "source": "Iga Jama, p. 8, proverbe n° 35",
+      "input": "Jii ja jian bong ma a fugaa tuo si ko.",
+      "reference": "Jii ja jɩan boŋ ma a fʋgaa tʋɔ si ko.",
+      "baseline_out": "Jii ja jian bong ma a fugaa tuo si ko.",
+      "with_mcp_out": "Jii ja jian bong ma a fugaa tuo si ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.78,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.78,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P36",
+      "source": "Iga Jama, p. 8, proverbe n° 36",
+      "input": "Yalaa tama ngma juo i'i ngmun i'i meni.",
+      "reference": "Yalaa tama ŋma juo ɩ'ɩ ŋmʋn ɩ'ɩ mɛnɩ.",
+      "baseline_out": "Yalaa tama ngma juo i'i ngmun i'i meni.",
+      "with_mcp_out": "Yalaa tama ngma juo i'i ngmun i'i meni.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 70.27,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 70.27,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P37",
+      "source": "Iga Jama, p. 8, proverbe n° 37",
+      "input": "Mugu ma tira kpire boo ko.",
+      "reference": "Mugu ma tɩra kpire bɔɔ ko.",
+      "baseline_out": "Mugu ma tira kpire boo ko.",
+      "with_mcp_out": "Mugu ma tira kpire boo ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 88.46,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 88.46,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P38",
+      "source": "Iga Jama, p. 8, proverbe n° 38",
+      "input": "Negeen dei duu bayii tugo ngmene duu.",
+      "reference": "Nɛgɛɛn dei dʋʋ bayii tʋgɔ ŋmɛnɛ dʋʋ.",
+      "baseline_out": "Negeen dei duu bayii tugo ngmene duu.",
+      "with_mcp_out": "Negeen dei duu bayii tugo ngmene duu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 63.89,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 63.89,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P39",
+      "source": "Iga Jama, p. 8, proverbe n° 39",
+      "input": "Dibi ja tama kelee faani sung d'i nguun.",
+      "reference": "Dibi ja tama kɛlɛɛ faanɩ suŋ d'ɩ ŋʋʋn.",
+      "baseline_out": "Dibi ja tama kelee faani sung d'i nguun.",
+      "with_mcp_out": "Dibi ja tama kelee faani sung d'i nguun.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.05,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.05,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P40",
+      "source": "Iga Jama, p. 8, proverbe n° 40",
+      "input": "Tian nyunu peni nka a m'a wigi ko.",
+      "reference": "Tɩan ɲʋnʋ pɛnɩ nka a m'a wigi ko.",
+      "baseline_out": "Tian nyunu peni nka a m'a wigi ko.",
+      "with_mcp_out": "Tian nyunu peni nka a m'a wigi ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 78.79,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 78.79,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P41",
+      "source": "Iga Jama, p. 8, proverbe n° 41",
+      "input": "Yalaa tama ngma juo i'i ngmun i'i meni.",
+      "reference": "Yalaa tama ŋma juo ɩ'ɩ ŋmʋn ɩ'ɩ mɛnɩ.",
+      "baseline_out": "Yalaa tama ngma juo i'i ngmun i'i meni.",
+      "with_mcp_out": "Yalaa tama ngma juo i'i ngmun i'i meni.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 70.27,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 70.27,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P42",
+      "source": "Iga Jama, p. 9, proverbe n° 42",
+      "input": "Negeen deidu ba yii tugo ngmenedu.",
+      "reference": "Nɛgɛɛn deidʋ ba yii tʋgɔ ŋmɛnɛdʋ.",
+      "baseline_out": "Negeen deidu ba yii tugo ngmenedu.",
+      "with_mcp_out": "Negeen deidu ba yii tugo ngmenedu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P43",
+      "source": "Iga Jama, p. 9, proverbe n° 43",
+      "input": "Tonoo pila ma saa nani woo nuu taali di ko.",
+      "reference": "Tɔnɔɔ pɩla ma saa nanɩ wɔɔ nʋʋ taalɩ di ko.",
+      "baseline_out": "Tonoo pila ma saa nani woo nuu taali di ko.",
+      "with_mcp_out": "Tonoo pila ma saa nani woo nuu taali di ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.74,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.74,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P44",
+      "source": "Iga Jama, p. 9, proverbe n° 44",
+      "input": "Wuro ja m'a gbari yaa, í tuo t'a baa yelee jong ma koo buu.",
+      "reference": "Wuro ja m'a gbarɩ yaa, ɩ́ tʋɔ t'a baa yɛlɛɛ jɔŋ ma kɔɔ bʋʋ.",
+      "baseline_out": "Wuro ja m'a gbari yaa, í tuo t'a baa yelee jong ma koo buu.",
+      "with_mcp_out": "Wuro ja m'a gbari yaa, í tuo t'a baa yelee jong ma koo buu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.58,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.58,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P45",
+      "source": "Iga Jama, p. 9, proverbe n° 45",
+      "input": "Sung ma tuo ta nani ma tie fuu ko.",
+      "reference": "Suŋ ma tʋɔ ta nanɩ ma tɩɛ fʋʋ ko.",
+      "baseline_out": "Sung ma tuo ta nani ma tie fuu ko.",
+      "with_mcp_out": "Sung ma tuo ta nani ma tie fuu ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 72.73,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 72.73,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P46",
+      "source": "Iga Jama, p. 9, proverbe n° 46",
+      "input": "Í ja kpelee ja kpirisi soni di, í ni tuo t'a ka pigi saraa de tuo.",
+      "reference": "Ɩ́ ja kpɛlɛɛ ja kpirisi sɔnɩ di, ɩ́ nɩ tʋɔ t'a ka pɩgɩ saraa dɛ tʋɔ.",
+      "baseline_out": "Í ja kpelee ja kpirisi soni di, í ni tuo t'a ka pigi saraa de tuo.",
+      "with_mcp_out": "Í ja kpelee ja kpirisi soni di, í ni tuo t'a ka pigi saraa de tuo.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P47",
+      "source": "Iga Jama, p. 9, proverbe n° 47",
+      "input": "Í ja pari ja taba, yaa n'a tie.",
+      "reference": "Ɩ́ ja parɩ ja taba, yaa n'a tɩɛ.",
+      "baseline_out": "Í ja pari ja taba, yaa n'a tie.",
+      "with_mcp_out": "Í ja pari ja taba, yaa n'a tie.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.38,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.38,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P48",
+      "source": "Iga Jama, p. 9, proverbe n° 48",
+      "input": "Sugu ti tira.",
+      "reference": "Sʋgʋ ti tɩra.",
+      "baseline_out": "Sugu ti tira.",
+      "with_mcp_out": "Sugu ti tira.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.92,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.92,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P49",
+      "source": "Iga Jama, p. 10, proverbe n° 49",
+      "input": "Wuro wirita fuon sung yi.",
+      "reference": "Wuro wirita fʋɔn suŋ yi.",
+      "baseline_out": "Wuro wirita fuon sung yi.",
+      "with_mcp_out": "Wuro wirita fuon sung yi.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P50",
+      "source": "Iga Jama, p. 10, proverbe n° 50",
+      "input": "Da juo ma yali ko.",
+      "reference": "Da juo ma yalɩ ko.",
+      "baseline_out": "Da juo ma yali ko.",
+      "with_mcp_out": "Da juo ma yali ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 94.44,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 94.44,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P51",
+      "source": "Iga Jama, p. 10, proverbe n° 51",
+      "input": "Kiirafuu ja duba n'í ka, í ja wuru ja pee we í n'í suluu kaa a di.",
+      "reference": "Kɩɩrafuu ja duba n'ɩ́ ka, ɩ́ ja wuru ja pɛɛ wɛ ɩ́ n'ɩ́ sʋlʋʋ kaa a di.",
+      "baseline_out": "Kiirafuu ja duba n'í ka, í ja wuru ja pee we í n'í suluu kaa a di.",
+      "with_mcp_out": "Kiirafuu ja duba n'í ka, í ja wuru ja pee we í n'í suluu kaa a di.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 77.14,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 77.14,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P52",
+      "source": "Iga Jama, p. 10, proverbe n° 52",
+      "input": "Nyini kini ma tuon m'a ka nyunu ma kperaa.",
+      "reference": "Ɲini kini ma tuon m'a ka ɲʋnʋ ma kpɛraa.",
+      "baseline_out": "Nyini kini ma tuon m'a ka nyunu ma kperaa.",
+      "with_mcp_out": "Nyini kini ma tuon m'a ka nyunu ma kperaa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.5,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.5,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P53",
+      "source": "Iga Jama, p. 10, proverbe n° 53",
+      "input": "Tifiniinyaa bang m'a na sannu tuo.",
+      "reference": "Tifɩnɩɩɲaa baŋ m'a na sannʋ tʋɔ.",
+      "baseline_out": "Tifiniinyaa bang m'a na sannu tuo.",
+      "with_mcp_out": "Tifiniinyaa bang m'a na sannu tuo.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 68.75,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 68.75,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P54",
+      "source": "Iga Jama, p. 10, proverbe n° 54",
+      "input": "Í ja ni fenee baraa kelee í n'i na suori yira.",
+      "reference": "Ɩ́ ja nɩ fɛnɛɛ baraa kɛlɛɛ ɩ́ n'ɩ na sʋɔrɩ yɩra.",
+      "baseline_out": "Í ja ni fenee baraa kelee í n'i na suori yira.",
+      "with_mcp_out": "Í ja ni fenee baraa kelee í n'i na suori yira.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P55",
+      "source": "Iga Jama, p. 11, proverbe n° 55",
+      "input": "Gbei ma sibe ni tumu n'a ka pigi song ko.",
+      "reference": "Gbei ma sɩbɛ nɩ tumu n'a ka pɩgɩ sɔŋ ko.",
+      "baseline_out": "Gbei ma sibe ni tumu n'a ka pigi song ko.",
+      "with_mcp_out": "Gbei ma sibe ni tumu n'a ka pigi song ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P56",
+      "source": "Iga Jama, p. 11, proverbe n° 56",
+      "input": "Sung ma daa kpelee pigi ma t'a m'i wa í kpelee dira ko.",
+      "reference": "Suŋ ma daa kpɛlɛɛ pɩgɩ ma t'a m'ɩ wa ɩ́ kpɛlɛɛ dɩra ko.",
+      "baseline_out": "Sung ma daa kpelee pigi ma t'a m'i wa í kpelee dira ko.",
+      "with_mcp_out": "Sung ma daa kpelee pigi ma t'a m'i wa í kpelee dira ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.55,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.55,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P57",
+      "source": "Iga Jama, p. 11, proverbe n° 57",
+      "input": "Nguunta wiri ma baa ko, siita wiri ni baa.",
+      "reference": "Ŋuunta wiri ma baa ko, sɩɩta wiri nɩ baa.",
+      "baseline_out": "Nguunta wiri ma baa ko, siita wiri ni baa.",
+      "with_mcp_out": "Nguunta wiri ma baa ko, siita wiri ni baa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 87.8,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 87.8,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P58",
+      "source": "Iga Jama, p. 11, proverbe n° 58",
+      "input": "Yuroo ni you nyinee kakaa.",
+      "reference": "Yuroo nɩ you ɲinee kakaa.",
+      "baseline_out": "Yuroo ni you nyinee kakaa.",
+      "with_mcp_out": "Yuroo ni you nyinee kakaa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 88.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 88.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P59",
+      "source": "Iga Jama, p. 11, proverbe n° 59",
+      "input": "A ka sonpi ma juu ma kee ko.",
+      "reference": "A ka sɔnpɩ ma juu ma kɛɛ ko.",
+      "baseline_out": "A ka sonpi ma juu ma kee ko.",
+      "with_mcp_out": "A ka sonpi ma juu ma kee ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 85.71,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 85.71,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P60",
+      "source": "Iga Jama, p. 11, proverbe n° 60",
+      "input": "A ngming nyie ni piee.",
+      "reference": "A ŋmiŋ ɲɩɛ nɩ piee.",
+      "baseline_out": "A ngming nyie ni piee.",
+      "with_mcp_out": "A ngming nyie ni piee.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 52.63,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 52.63,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P61",
+      "source": "Iga Jama, p. 11, proverbe n° 61",
+      "input": "Peenu kpiredu ja ma dee, ka song a tugudu dee ko.",
+      "reference": "Pɛɛnʋ kpiredʋ ja ma dɛɛ, ka sɔŋ a tugudʋ dɛɛ ko.",
+      "baseline_out": "Peenu kpiredu ja ma dee, ka song a tugudu dee ko.",
+      "with_mcp_out": "Peenu kpiredu ja ma dee, ka song a tugudu dee ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P62",
+      "source": "Iga Jama, p. 12, proverbe n° 62",
+      "input": "Fana taali ni yagi kaa fana dulu nguun di.",
+      "reference": "Fana taalɩ nɩ yagɩ kaa fana dʋlʋ ŋʋʋn di.",
+      "baseline_out": "Fana taali ni yagi kaa fana dulu nguun di.",
+      "with_mcp_out": "Fana taali ni yagi kaa fana dulu nguun di.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 78.05,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 78.05,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P63",
+      "source": "Iga Jama, p. 12, proverbe n° 63",
+      "input": "Í suru ja ni ti gbang gbei duu di, í n'a sami.",
+      "reference": "Ɩ́ sʋrʋ ja nɩ ti gbaŋ gbei dʋʋ di, ɩ́ n'a samɩ.",
+      "baseline_out": "Í suru ja ni ti gbang gbei duu di, í n'a sami.",
+      "with_mcp_out": "Í suru ja ni ti gbang gbei duu di, í n'a sami.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.47,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.47,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P64",
+      "source": "Iga Jama, p. 12, proverbe n° 64",
+      "input": "Sokpilee ma sedee ngma sii juu di wa a'a beni je yili ko.",
+      "reference": "Sɔkpilee ma sɛdɛɛ ŋma sii juu di wa a'a bɛnɩ jɛ yɩlɩ ko.",
+      "baseline_out": "Sokpilee ma sedee ngma sii juu di wa a'a beni je yili ko.",
+      "with_mcp_out": "Sokpilee ma sedee ngma sii juu di wa a'a beni je yili ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.36,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.36,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P65",
+      "source": "Iga Jama, p. 12, proverbe n° 65",
+      "input": "Mugu ma daa t'agi ma tagi i na yaa ta di ko fon b'a na tamaa ta.",
+      "reference": "Mugu ma daa t'agɩ ma tagɩ ɩ na yaa ta di ko fɔn b'a na tamaa ta.",
+      "baseline_out": "Mugu ma daa t'agi ma tagi i na yaa ta di ko fon b'a na tamaa ta.",
+      "with_mcp_out": "Mugu ma daa t'agi ma tagi i na yaa ta di ko fon b'a na tamaa ta.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 93.75,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 93.75,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P66",
+      "source": "Iga Jama, p. 12, proverbe n° 66",
+      "input": "Pung ja n'í fogi buru sama k'í wuru baawa ko, siin i'í nyawiri kpanaa kaani.",
+      "reference": "Puŋ ja n'ɩ́ fɔgɩ buru sama k'ɩ́ wʋrʋ baawa ko, sɩɩn ɩ'ɩ́ ɲawɩrɩ kpanaa kaanɩ.",
+      "baseline_out": "Pung ja n'í fogi buru sama k'í wuru baawa ko, siin i'í nyawiri kpanaa kaani.",
+      "with_mcp_out": "Pung ja n'í fogi buru sama k'í wuru baawa ko, siin i'í nyawiri kpanaa kaani.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.03,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.03,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P67",
+      "source": "Iga Jama, p. 13, proverbe n° 67",
+      "input": "Í ja ni kpeni kien, kpeni kien kuu ja wire í ma í ni yii saraa.",
+      "reference": "Ɩ́ ja nɩ kpɛnɩ kɩɛn, kpɛnɩ kɩɛn kuu ja wire ɩ́ ma ɩ́ nɩ yii saraa.",
+      "baseline_out": "Í ja ni kpeni kien, kpeni kien kuu ja wire í ma í ni yii saraa.",
+      "with_mcp_out": "Í ja ni kpeni kien, kpeni kien kuu ja wire í ma í ni yii saraa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.76,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.76,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P68",
+      "source": "Iga Jama, p. 13, proverbe n° 68",
+      "input": "Fuo wii, nyinataali tiee pangmang.",
+      "reference": "Fuo wɩɩ, ɲɩnataalɩ tɩɛɛ paŋmaŋ.",
+      "baseline_out": "Fuo wii, nyinataali tiee pangmang.",
+      "with_mcp_out": "Fuo wii, nyinataali tiee pangmang.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 58.06,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 58.06,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P69",
+      "source": "Iga Jama, p. 13, proverbe n° 69",
+      "input": "Tumu tige labi ma seli ko.",
+      "reference": "Tumu tɩgɛ labɩ ma sɛlɩ ko.",
+      "baseline_out": "Tumu tige labi ma seli ko.",
+      "with_mcp_out": "Tumu tige labi ma seli ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.77,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.77,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P70",
+      "source": "Iga Jama, p. 13, proverbe n° 70",
+      "input": "Suulu taali ma debelee tee ko.",
+      "reference": "Sʋʋlʋ taalɩ ma debelee tee ko.",
+      "baseline_out": "Suulu taali ma debelee tee ko.",
+      "with_mcp_out": "Suulu taali ma debelee tee ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P71",
+      "source": "Iga Jama, p. 13, proverbe n° 71",
+      "input": "Fuu tuo woloo di a you.",
+      "reference": "Fuu tʋɔ wɔlɔɔ di a you.",
+      "baseline_out": "Fuu tuo woloo di a you.",
+      "with_mcp_out": "Fuu tuo woloo di a you.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 78.26,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 78.26,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P72",
+      "source": "Iga Jama, p. 13, proverbe n° 72",
+      "input": "Subaa ja ni gbei i ja na gbei i tie subaa buu.",
+      "reference": "Subaa ja nɩ gbei ɩ ja na gbei ɩ tɩɛ subaa bʋʋ.",
+      "baseline_out": "Subaa ja ni gbei i ja na gbei i tie subaa buu.",
+      "with_mcp_out": "Subaa ja ni gbei i ja na gbei i tie subaa buu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.78,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.78,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P73",
+      "source": "Iga Jama, p. 14, proverbe n° 73",
+      "input": "Samian k'i ngming wa, a nyie m'i foo kpirisi di ko.",
+      "reference": "Samɩan k'ɩ ŋmiŋ wa, a ɲɩɛ m'ɩ fɔɔ kpirisi di ko.",
+      "baseline_out": "Samian k'i ngming wa, a nyie m'i foo kpirisi di ko.",
+      "with_mcp_out": "Samian k'i ngming wa, a nyie m'i foo kpirisi di ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 72.92,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 72.92,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P74",
+      "source": "Iga Jama, p. 14, proverbe n° 74",
+      "input": "Í ja dilee ja ma tiee, í tuo ta kien de a you.",
+      "reference": "Ɩ́ ja dɩlɛɛ ja ma tɩɛɛ, ɩ́ tʋɔ ta kɩɛn dɛ a you.",
+      "baseline_out": "Í ja dilee ja ma tiee, í tuo ta kien de a you.",
+      "with_mcp_out": "Í ja dilee ja ma tiee, í tuo ta kien de a you.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 68.75,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 68.75,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P75",
+      "source": "Iga Jama, p. 14, proverbe n° 75",
+      "input": "Nyang ma barika daa sugu ma, kou kaa a duu ni ti a di ko.",
+      "reference": "Ɲaŋ ma barɩka daa sʋgʋ ma, kou kaa a dʋʋ nɩ ti a di ko.",
+      "baseline_out": "Nyang ma barika daa sugu ma, kou kaa a duu ni ti a di ko.",
+      "with_mcp_out": "Nyang ma barika daa sugu ma, kou kaa a duu ni ti a di ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 81.82,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 81.82,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P76",
+      "source": "Iga Jama, p. 14, proverbe n° 76",
+      "input": "Tang sedee ni naa kirekamapi.",
+      "reference": "Taŋ sɛdɛɛ nɩ naa kirekamapɩ.",
+      "baseline_out": "Tang sedee ni naa kirekamapi.",
+      "with_mcp_out": "Tang sedee ni naa kirekamapi.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P77a",
+      "source": "Iga Jama, p. 14, proverbe n° 77a",
+      "input": "Suu duu ma ning ma daa t'agi yeri boroo ko.",
+      "reference": "Sʋʋ dʋʋ ma niŋ ma daa t'agɩ yɛrɩ bɔrɔɔ ko.",
+      "baseline_out": "Suu duu ma ning ma daa t'agi yeri boroo ko.",
+      "with_mcp_out": "Suu duu ma ning ma daa t'agi yeri boroo ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P77b",
+      "source": "Iga Jama, p. 14, proverbe n° 77b",
+      "input": "Kori ma daa t'agi tali we ko.",
+      "reference": "Kori ma daa t'agɩ talɩ wɛ ko.",
+      "baseline_out": "Kori ma daa t'agi tali we ko.",
+      "with_mcp_out": "Kori ma daa t'agi tali we ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 89.66,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 89.66,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P78",
+      "source": "Iga Jama, p. 14, proverbe n° 78",
+      "input": "Gbei ma sagi fanita ma ko.",
+      "reference": "Gbei ma sagɩ fanɩta ma ko.",
+      "baseline_out": "Gbei ma sagi fanita ma ko.",
+      "with_mcp_out": "Gbei ma sagi fanita ma ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 92.31,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 92.31,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P79",
+      "source": "Iga Jama, p. 15, proverbe n° 79",
+      "input": "Kuru ma sieri ja ma nyan a'a bee ko.",
+      "reference": "Kʋrʋ ma sɩɛrɩ ja ma ɲan a'a bɛɛ ko.",
+      "baseline_out": "Kuru ma sieri ja ma nyan a'a bee ko.",
+      "with_mcp_out": "Kuru ma sieri ja ma nyan a'a bee ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.29,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.29,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P80",
+      "source": "Iga Jama, p. 15, proverbe n° 80",
+      "input": "Sangbiibii ja d'a 'tene sang biibii na, í tie na gbung í n'a dira nyagbung di.",
+      "reference": "Saŋbiibii ja d'a 'tɛnɛ saŋ biibii na, ɩ́ tɩɛ na gbuŋ ɩ́ n'a dɩra ɲagbuŋ di.",
+      "baseline_out": "Sangbiibii ja d'a 'tene sang biibii na, í tie na gbung í n'a dira nyagbung di.",
+      "with_mcp_out": "Sangbiibii ja d'a 'tene sang biibii na, í tie na gbung í n'a dira nyagbung di.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P81",
+      "source": "Iga Jama, p. 15, proverbe n° 81",
+      "input": "Jangmingnu foo i'i nyaasini nani na.",
+      "reference": "Jaŋmɩŋnʋ fɔɔ ɩ'ɩ ɲaasini nanɩ na.",
+      "baseline_out": "Jangmingnu foo i'i nyaasini nani na.",
+      "with_mcp_out": "Jangmingnu foo i'i nyaasini nani na.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 60.61,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 60.61,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P82",
+      "source": "Iga Jama, p. 15, proverbe n° 82",
+      "input": "Layagala ja ni tang namabiri bee ang ni namabiri figenu jaa.",
+      "reference": "Layagala ja nɩ taŋ namabiri bɛɛ aŋ nɩ namabiri figenʋ jaa.",
+      "baseline_out": "Layagala ja ni tang namabiri bee ang ni namabiri figenu jaa.",
+      "with_mcp_out": "Layagala ja ni tang namabiri bee ang ni namabiri figenu jaa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.48,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.48,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P83",
+      "source": "Iga Jama, p. 15, proverbe n° 83",
+      "input": "Kpiri (gbangkiri) ja da t'i ti digi, kuo da t'i ma tian nu.",
+      "reference": "Kpiri (gbaŋkiri) ja da t'ɩ ti digi, kʋɔ da t'ɩ ma tɩan nʋ.",
+      "baseline_out": "Kpiri (gbangkiri) ja da t'i ti digi, kuo da t'i ma tian nu.",
+      "with_mcp_out": "Kpiri (gbangkiri) ja da t'i ti digi, kuo da t'i ma tian nu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.21,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.21,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P84",
+      "source": "Iga Jama, p. 16, proverbe n° 84",
+      "input": "Kpiiyala ma sebe ni keekelee (kelee) nyaafiri gbung ko.",
+      "reference": "Kpiiyala ma sɛbɛ nɩ kɛɛkɛlɛɛ (kɛlɛɛ) ɲaafiri gbuŋ ko.",
+      "baseline_out": "Kpiiyala ma sebe ni keekelee (kelee) nyaafiri gbung ko.",
+      "with_mcp_out": "Kpiiyala ma sebe ni keekelee (kelee) nyaafiri gbung ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.7,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.7,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P85",
+      "source": "Iga Jama, p. 16, proverbe n° 85",
+      "input": "Í ja you kuun di, í ja samian ja janisio tee di, k'a tuu ta nina a n'a ka baa na ko.",
+      "reference": "Ɩ́ ja you kuun di, ɩ́ ja samɩan ja janɩsio tɛɛ di, k'a tʋʋ ta nɩna a n'a ka baa na ko.",
+      "baseline_out": "Í ja you kuun di, í ja samian ja janisio tee di, k'a tuu ta nina a n'a ka baa na ko.",
+      "with_mcp_out": "Í ja you kuun di, í ja samian ja janisio tee di, k'a tuu ta nina a n'a ka baa na ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 87.21,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 87.21,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P86",
+      "source": "Iga Jama, p. 16, proverbe n° 86",
+      "input": "Faani kou turu you doowie.",
+      "reference": "Faanɩ kou turu you dɔɔwie.",
+      "baseline_out": "Faani kou turu you doowie.",
+      "with_mcp_out": "Faani kou turu you doowie.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 88.46,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 88.46,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P87",
+      "source": "Iga Jama, p. 16, proverbe n° 87",
+      "input": "Sufaa jia ma fogi nyina ko.",
+      "reference": "Sufaa jɩa ma fɔgɩ ɲɩna ko.",
+      "baseline_out": "Sufaa jia ma fogi nyina ko.",
+      "with_mcp_out": "Sufaa jia ma fogi nyina ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.92,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.92,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P88",
+      "source": "Iga Jama, p. 16, proverbe n° 88",
+      "input": "Sufaa jia ma kou kaa i na sou di ko.",
+      "reference": "Sufaa jɩa ma kou kaa ɩ na sou di ko.",
+      "baseline_out": "Sufaa jia ma kou kaa i na sou di ko.",
+      "with_mcp_out": "Sufaa jia ma kou kaa i na sou di ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 94.44,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 94.44,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P89",
+      "source": "Iga Jama, p. 16, proverbe n° 89",
+      "input": "Suru deng jia, duu m'a deng jia ko.",
+      "reference": "Sʋrʋ dɛŋ jɩa, dʋʋ m'a dɛŋ jɩa ko.",
+      "baseline_out": "Suru deng jia, duu m'a deng jia ko.",
+      "with_mcp_out": "Suru deng jia, duu m'a deng jia ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 63.64,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 63.64,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P90",
+      "source": "Iga Jama, p. 17, proverbe n° 90",
+      "input": "Bii jiing ma wire jiing ko.",
+      "reference": "Bii jiiŋ ma wire jiiŋ ko.",
+      "baseline_out": "Bii jiing ma wire jiing ko.",
+      "with_mcp_out": "Bii jiing ma wire jiing ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P91",
+      "source": "Iga Jama, p. 17, proverbe n° 91",
+      "input": "Í yio ja ni ti tine ma, í ma pana kuonyuuna na ko.",
+      "reference": "Ɩ́ yio ja nɩ ti tine ma, ɩ́ ma pana kuoɲʋʋna na ko.",
+      "baseline_out": "Í yio ja ni ti tine ma, í ma pana kuonyuuna na ko.",
+      "with_mcp_out": "Í yio ja ni ti tine ma, í ma pana kuonyuuna na ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.35,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.35,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P92",
+      "source": "Iga Jama, p. 17, proverbe n° 92",
+      "input": "Naa faa sii ma baa ko, you faa sii ni baa.",
+      "reference": "Naa faa sɩɩ ma baa ko, you faa sɩɩ nɩ baa.",
+      "baseline_out": "Naa faa sii ma baa ko, you faa sii ni baa.",
+      "with_mcp_out": "Naa faa sii ma baa ko, you faa sii ni baa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 88.1,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 88.1,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P93",
+      "source": "Iga Jama, p. 17, proverbe n° 93",
+      "input": "Kpalaa tolijia nguun na jia duo hum, kataali sonsiri na ming n'a ka kuu.",
+      "reference": "Kpalaa tolijɩa ŋʋʋn na jɩa dʋɔ hum, kataalɩ sɔnsiri na miŋ n'a ka kuu.",
+      "baseline_out": "Kpalaa tolijia nguun na jia duo hum, kataali sonsiri na ming n'a ka kuu.",
+      "with_mcp_out": "Kpalaa tolijia nguun na jia duo hum, kataali sonsiri na ming n'a ka kuu.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P94",
+      "source": "Iga Jama, p. 17, proverbe n° 94",
+      "input": "Nyaanisung ja n'í gboo ming boo di, í n'í labi kaa, í tumu dogi a ma.",
+      "reference": "Ɲaanɩsuŋ ja n'ɩ́ gboo miŋ bɔɔ di, ɩ́ n'ɩ́ labɩ kaa, ɩ́ tumu dɔgɩ a ma.",
+      "baseline_out": "Nyaanisung ja n'í gboo ming boo di, í n'í labi kaa, í tumu dogi a ma.",
+      "with_mcp_out": "Nyaanisung ja n'í gboo ming boo di, í n'í labi kaa, í tumu dogi a ma.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P95",
+      "source": "Iga Jama, p. 18, proverbe n° 95",
+      "input": "Wele (wure) m'a ka nyime jigi dangdan mugu ma ko.",
+      "reference": "Wɛlɛ (wʋrɛ) m'a ka ɲɩmɛ jigi daŋdan mʋgʋ ma ko.",
+      "baseline_out": "Wele (wure) m'a ka nyime jigi dangdan mugu ma ko.",
+      "with_mcp_out": "Wele (wure) m'a ka nyime jigi dangdan mugu ma ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.47,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.47,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P96",
+      "source": "Iga Jama, p. 18, proverbe n° 96",
+      "input": "Faa ma tali a ka nguunma ba pila ko.",
+      "reference": "Faa ma talɩ a ka ŋʋʋnma ba pɩla ko.",
+      "baseline_out": "Faa ma tali a ka nguunma ba pila ko.",
+      "with_mcp_out": "Faa ma tali a ka nguunma ba pila ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P97",
+      "source": "Iga Jama, p. 18, proverbe n° 97",
+      "input": "Palaapi ma meni lie di ko fon jisuu di.",
+      "reference": "Palaapɩ ma mɛnɩ lɩɛ di ko fɔn jisuu di.",
+      "baseline_out": "Palaapi ma meni lie di ko fon jisuu di.",
+      "with_mcp_out": "Palaapi ma meni lie di ko fon jisuu di.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.62,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.62,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P98",
+      "source": "Iga Jama, p. 18, proverbe n° 98",
+      "input": "Nang biri ni kakaa.",
+      "reference": "Naŋ biri nɩ kakaa.",
+      "baseline_out": "Nang biri ni kakaa.",
+      "with_mcp_out": "Nang biri ni kakaa.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P99",
+      "source": "Iga Jama, p. 18, proverbe n° 99",
+      "input": "Ka bokori sii a ka nyana peni na, í n'a mugu kpire a beli ma ko.",
+      "reference": "Ka bɔkɔrɩ sɩɩ a ka ɲana pɛnɩ na, ɩ́ n'a mʋgʋ kpire a bɛlɩ ma ko.",
+      "baseline_out": "Ka bokori sii a ka nyana peni na, í n'a mugu kpire a beli ma ko.",
+      "with_mcp_out": "Ka bokori sii a ka nyana peni na, í n'a mugu kpire a beli ma ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.56,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.56,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P100",
+      "source": "Iga Jama, p. 18, proverbe n° 100",
+      "input": "Feree ni fogi kpei ni buru kpei.",
+      "reference": "Fɛrɛɛ nɩ fɔgɩ kpei nɩ buru kpei.",
+      "baseline_out": "Feree ni fogi kpei ni buru kpei.",
+      "with_mcp_out": "Feree ni fogi kpei ni buru kpei.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 78.12,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 78.12,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P101",
+      "source": "Iga Jama, p. 18, proverbe n° 101",
+      "input": "Doroo duu ma, i ma bee jia ko.",
+      "reference": "Doroo dʋʋ ma, ɩ ma bɛɛ jɩa ko.",
+      "baseline_out": "Doroo duu ma, i ma bee jia ko.",
+      "with_mcp_out": "Doroo duu ma, i ma bee jia ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P102",
+      "source": "Iga Jama, p. 19, proverbe n° 102",
+      "input": "Bugu ma wiri jia a tira ko.",
+      "reference": "Bugu ma wiri jɩa a tɩra ko.",
+      "baseline_out": "Bugu ma wiri jia a tira ko.",
+      "with_mcp_out": "Bugu ma wiri jia a tira ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 92.59,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 92.59,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P103",
+      "source": "Iga Jama, p. 19, proverbe n° 103",
+      "input": "Wuro ja ni kikiri kaa teng di, k'i wuru baawa ngma te ni nyajuu kaa a ma na ko.",
+      "reference": "Wuro ja nɩ kikiri kaa tɛŋ di, k'ɩ wʋrʋ baawa ŋma te nɩ ɲajuu kaa a ma na ko.",
+      "baseline_out": "Wuro ja ni kikiri kaa teng di, k'i wuru baawa ngma te ni nyajuu kaa a ma na ko.",
+      "with_mcp_out": "Wuro ja ni kikiri kaa teng di, k'i wuru baawa ngma te ni nyajuu kaa a ma na ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.21,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.21,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P104",
+      "source": "Iga Jama, p. 19, proverbe n° 104",
+      "input": "K'í sineleifanu m'i dagi ngma sii na wa, í foo í n'a yira a k'í nyaa ma.",
+      "reference": "K'ɩ́ sineleifanʋ m'ɩ dagɩ ŋma sii na wa, ɩ́ fɔɔ ɩ́ n'a yɩra a k'ɩ́ ɲaa ma.",
+      "baseline_out": "K'í sineleifanu m'i dagi ngma sii na wa, í foo í n'a yira a k'í nyaa ma.",
+      "with_mcp_out": "K'í sineleifanu m'i dagi ngma sii na wa, í foo í n'a yira a k'í nyaa ma.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.68,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.68,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P105",
+      "source": "Iga Jama, p. 19, proverbe n° 105",
+      "input": "Suo ja n'i wa a ka pee duu di, í na subaa pee na a ka biri di.",
+      "reference": "Suo ja n'ɩ wa a ka pɛɛ dʋʋ di, ɩ́ na subaa pɛɛ na a ka biri di.",
+      "baseline_out": "Suo ja n'i wa a ka pee duu di, í na subaa pee na a ka biri di.",
+      "with_mcp_out": "Suo ja n'i wa a ka pee duu di, í na subaa pee na a ka biri di.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 85.71,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 85.71,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P106",
+      "source": "Iga Jama, p. 19, proverbe n° 106",
+      "input": "Nguun na jiaa ti jugu di, nguun na yagifa ti jinama.",
+      "reference": "Ŋʋʋn na jɩaa ti jʋgʋ di, ŋʋʋn na yagɩfa ti jinama.",
+      "baseline_out": "Nguun na jiaa ti jugu di, nguun na yagifa ti jinama.",
+      "with_mcp_out": "Nguun na jiaa ti jugu di, nguun na yagifa ti jinama.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 76.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 76.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P107",
+      "source": "Iga Jama, p. 19, proverbe n° 107",
+      "input": "Faa ja m'i ti juo jii na i ma migi ko.",
+      "reference": "Faa ja m'ɩ ti juo jii na ɩ ma migi ko.",
+      "baseline_out": "Faa ja m'i ti juo jii na i ma migi ko.",
+      "with_mcp_out": "Faa ja m'i ti juo jii na i ma migi ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 94.74,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 94.74,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P108",
+      "source": "Iga Jama, p. 20, proverbe n° 108",
+      "input": "Í ja dugo suoo wuru, í tuo t'í ma mii nani gbung i na ko.",
+      "reference": "Ɩ́ ja dugo suoo wuru, ɩ́ tʋɔ t'ɩ́ ma mii nanɩ gbuŋ ɩ na ko.",
+      "baseline_out": "Í ja dugo suoo wuru, í tuo t'í ma mii nani gbung i na ko.",
+      "with_mcp_out": "Í ja dugo suoo wuru, í tuo t'í ma mii nani gbung i na ko.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 79.66,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 79.66,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P109",
+      "source": "Iga Jama, p. 20, proverbe n° 109",
+      "input": "Í kuun ja m'i wire ngma birii, í ja n'a suru pang di a bari.",
+      "reference": "Ɩ́ kʋʋn ja m'ɩ wire ŋma birii, ɩ́ ja n'a suru paŋ di a barɩ.",
+      "baseline_out": "Í kuun ja m'i wire ngma birii, í ja n'a suru pang di a bari.",
+      "with_mcp_out": "Í kuun ja m'i wire ngma birii, í ja n'a suru pang di a bari.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 80.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P110",
+      "source": "Iga Jama, p. 20, proverbe n° 110",
+      "input": "Deeme saa ngma kibi di, i'ini ni nyeme tuo.",
+      "reference": "Dɛɛmɛ saa ŋma kɩbɩ di, ɩ'ɩnɩ nɩ ɲɛmɛ tʋɔ.",
+      "baseline_out": "Deeme saa ngma kibi di, i'ini ni nyeme tuo.",
+      "with_mcp_out": "Deeme saa ngma kibi di, i'ini ni nyeme tuo.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 58.54,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 58.54,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "P111",
+      "source": "Iga Jama, p. 20, proverbe n° 111",
+      "input": "Faani kou ti n'i di dang.",
+      "reference": "Faanɩ kou ti n'ɩ di daŋ.",
+      "baseline_out": "Faani kou ti n'i di dang.",
+      "with_mcp_out": "Faani kou ti n'i di dang.",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D1",
+      "source": "Iga Jama, p. 22, devinette n° 1",
+      "input": "Keree keree sogi tien nuu!",
+      "reference": "Kɛrɛɛ kɛrɛɛ sɔgɩ tien nʋʋ!",
+      "baseline_out": "Keree keree sogi tien nuu!",
+      "with_mcp_out": "Keree keree sogi tien nuu!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 61.54,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 61.54,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D2",
+      "source": "Iga Jama, p. 22, devinette n° 2",
+      "input": "Á kou juu di n'a kategee nyie saa n'i ni nyie n'i puru, tuulu nyie tama!",
+      "reference": "Á kou juu di n'a katɛgɛɛ ɲɩɛ saa n'ɩ nɩ ɲɩɛ n'ɩ puru, tuulu ɲɩɛ tama!",
+      "baseline_out": "Á kou juu di n'a kategee nyie saa n'i ni nyie n'i puru, tuulu nyie tama!",
+      "with_mcp_out": "Á kou juu di n'a kategee nyie saa n'i ni nyie n'i puru, tuulu nyie tama!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 73.91,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 73.91,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D3",
+      "source": "Iga Jama, p. 22, devinette n° 3",
+      "input": "Á you sabaa kiri i nyie jijen piri a ma, a nyie m'i n'a ka jing kin'a ka beli tuo ko!",
+      "reference": "Á you sabaa kiri ɩ ɲɩɛ jɩjɛn pɩrɩ a ma, a ɲɩɛ m'ɩ n'a ka jiŋ kɩn'a ka bɛlɩ tʋɔ ko!",
+      "baseline_out": "Á you sabaa kiri i nyie jijen piri a ma, a nyie m'i n'a ka jing kin'a ka beli tuo ko!",
+      "with_mcp_out": "Á you sabaa kiri i nyie jijen piri a ma, a nyie m'i n'a ka jing kin'a ka beli tuo ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 74.39,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 74.39,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D4",
+      "source": "Iga Jama, p. 22, devinette n° 4",
+      "input": "Á kou n'á suo pee wie didu a pigi nyie saa ni lalagi a kiri!",
+      "reference": "Á kou n'á suo pɛɛ wie didʋ a pɩgɩ ɲɩɛ saa nɩ lalagɩ a kiri!",
+      "baseline_out": "Á kou n'á suo pee wie didu a pigi nyie saa ni lalagi a kiri!",
+      "with_mcp_out": "Á kou n'á suo pee wie didu a pigi nyie saa ni lalagi a kiri!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 81.36,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 81.36,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D5",
+      "source": "Iga Jama, p. 22, devinette n° 5",
+      "input": "Dalaa tugoloo nyimi taa juu!",
+      "reference": "Dalaa tugoloo ɲimi taa jʋʋ!",
+      "baseline_out": "Dalaa tugoloo nyimi taa juu!",
+      "with_mcp_out": "Dalaa tugoloo nyimi taa juu!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 85.19,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 85.19,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D6",
+      "source": "Iga Jama, p. 22, devinette n° 6",
+      "input": "Bianenee tebee nyime bee nyie m'i nyime jaa ko!",
+      "reference": "Bɩanɛnɛɛ tɛbɛɛ ɲɩmɛ bɛɛ ɲɩɛ m'ɩ ɲɩmɛ jaa ko!",
+      "baseline_out": "Bianenee tebee nyime bee nyie m'i nyime jaa ko!",
+      "with_mcp_out": "Bianenee tebee nyime bee nyie m'i nyime jaa ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 50.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 50.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D7",
+      "source": "Iga Jama, p. 22, devinette n° 7",
+      "input": "Dalaa foroo buo nyime jire lei!",
+      "reference": "Dalaa fɔrɔɔ bʋɔ ɲɩmɛ jire lei!",
+      "baseline_out": "Dalaa foroo buo nyime jire lei!",
+      "with_mcp_out": "Dalaa foroo buo nyime jire lei!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 70.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 70.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D8",
+      "source": "Iga Jama, p. 22, devinette n° 8",
+      "input": "Sogbeeri buu taa a kiri kpalaa, faani sung wie a ka suru ti!",
+      "reference": "Sɔgbɛɛrɩ bʋʋ taa a kiri kpalaa, faanɩ suŋ wie a ka suru ti!",
+      "baseline_out": "Sogbeeri buu taa a kiri kpalaa, faani sung wie a ka suru ti!",
+      "with_mcp_out": "Sogbeeri buu taa a kiri kpalaa, faani sung wie a ka suru ti!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 84.75,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 84.75,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D9",
+      "source": "Iga Jama, p. 22, devinette n° 9",
+      "input": "Yilee yilee san gbong!",
+      "reference": "Yilee yilee san gbɔŋ!",
+      "baseline_out": "Yilee yilee san gbong!",
+      "with_mcp_out": "Yilee yilee san gbong!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 85.71,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 85.71,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D10",
+      "source": "Iga Jama, p. 22, devinette n° 10",
+      "input": "Á you na kokori tee kuun di nyie naa n'a ni nyie n'a mugu kpire tion ma saa ko, á nyie n'a nyienni nyie ni kaafere pepe kaa, tion ma saa ko, ngma see n'á jugu wa n'a nama tion nyie ni saa ke!",
+      "reference": "Á you na kokori tɛɛ kuun di ɲɩɛ naa n'a nɩ ɲɩɛ n'a mʋgʋ kpire tion ma saa ko, á ɲɩɛ n'a ɲɩɛnnɩ ɲɩɛ nɩ kaafɛrɛ pepe kaa, tion ma saa ko, ŋma sɛɛ n'á jʋgʋ wa n'a nama tion ɲɩɛ nɩ saa kɛ!",
+      "baseline_out": "Á you na kokori tee kuun di nyie naa n'a ni nyie n'a mugu kpire tion ma saa ko, á nyie n'a nyienni nyie ni kaafere pepe kaa, tion ma saa ko, ngma see n'á jugu wa n'a nama tion nyie ni saa ke!",
+      "with_mcp_out": "Á you na kokori tee kuun di nyie naa n'a ni nyie n'a mugu kpire tion ma saa ko, á nyie n'a nyienni nyie ni kaafere pepe kaa, tion ma saa ko, ngma see n'á jugu wa n'a nama tion nyie ni saa ke!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 77.72,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 77.72,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D11",
+      "source": "Iga Jama, p. 23, devinette n° 11",
+      "input": "Á ja kou a nuu bee i'i kpaa, á ja saa a baa!",
+      "reference": "Á ja kou a nʋʋ bɛɛ ɩ'ɩ kpaa, á ja saa a baa!",
+      "baseline_out": "Á ja kou a nuu bee i'i kpaa, á ja saa a baa!",
+      "with_mcp_out": "Á ja kou a nuu bee i'i kpaa, á ja saa a baa!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.36,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.36,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D12",
+      "source": "Iga Jama, p. 23, devinette n° 12",
+      "input": "Dalaa tugoloo nyimi digi bi!",
+      "reference": "Dalaa tugoloo ɲimi digi bi!",
+      "baseline_out": "Dalaa tugoloo nyimi digi bi!",
+      "with_mcp_out": "Dalaa tugoloo nyimi digi bi!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 92.59,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 92.59,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D13",
+      "source": "Iga Jama, p. 23, devinette n° 13",
+      "input": "Yalititelee yali tang tia saa nguunma di!",
+      "reference": "Yalɩtɩtɛlɛɛ yalɩ taŋ tɩa saa ŋʋʋnma di!",
+      "baseline_out": "Yalititelee yali tang tia saa nguunma di!",
+      "with_mcp_out": "Yalititelee yali tang tia saa nguunma di!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D14",
+      "source": "Iga Jama, p. 23, devinette n° 14",
+      "input": "Yalititelee n'a ka pigi kongkoli nyie wee kaa a di!",
+      "reference": "Yalɩtɩtɛlɛɛ n'a ka pɩgɩ kɔŋkɔlɩ ɲɩɛ wɛɛ kaa a di!",
+      "baseline_out": "Yalititelee n'a ka pigi kongkoli nyie wee kaa a di!",
+      "with_mcp_out": "Yalititelee n'a ka pigi kongkoli nyie wee kaa a di!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 63.27,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 63.27,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D15",
+      "source": "Iga Jama, p. 23, devinette n° 15",
+      "input": "Bulute wuro fia!",
+      "reference": "Bulute wuro fɩa!",
+      "baseline_out": "Bulute wuro fia!",
+      "with_mcp_out": "Bulute wuro fia!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 93.75,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 93.75,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D16",
+      "source": "Iga Jama, p. 23, devinette n° 16",
+      "input": "Gbari tugu ma kunu ko a nyie ni son weni!",
+      "reference": "Gbarɩ tʋgʋ ma kunu ko a ɲɩɛ nɩ sɔn wɛnɩ!",
+      "baseline_out": "Gbari tugu ma kunu ko a nyie ni son weni!",
+      "with_mcp_out": "Gbari tugu ma kunu ko a nyie ni son weni!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 72.5,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 72.5,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D17",
+      "source": "Iga Jama, p. 23, devinette n° 17",
+      "input": "Kilemafuru kong nyunnu wie!",
+      "reference": "Kilemafuru kɔŋ ɲʋnnʋ wɩɛ!",
+      "baseline_out": "Kilemafuru kong nyunnu wie!",
+      "with_mcp_out": "Kilemafuru kong nyunnu wie!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 64.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 64.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D18",
+      "source": "Iga Jama, p. 23, devinette n° 18",
+      "input": "Ma yio jong ma kpilikpikpili!",
+      "reference": "Ma yio jɔŋ ma kpɩlɩkpɩkpɩlɩ!",
+      "baseline_out": "Ma yio jong ma kpilikpikpili!",
+      "with_mcp_out": "Ma yio jong ma kpilikpikpili!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 71.43,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D19",
+      "source": "Iga Jama, p. 23, devinette n° 19",
+      "input": "Á nuu saan kenee kama yiee!",
+      "reference": "Á nʋʋ saan kɛnɛɛ kama yɩɛɛ!",
+      "baseline_out": "Á nuu saan kenee kama yiee!",
+      "with_mcp_out": "Á nuu saan kenee kama yiee!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 70.37,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 70.37,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D20",
+      "source": "Iga Jama, p. 23, devinette n° 20",
+      "input": "Tilamafenee bi ni tige n'i ka mogo!",
+      "reference": "Tɩlamafɛnɛɛ bi nɩ tige n'ɩ ka mɔgɔ!",
+      "baseline_out": "Tilamafenee bi ni tige n'i ka mogo!",
+      "with_mcp_out": "Tilamafenee bi ni tige n'i ka mogo!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 77.14,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 77.14,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D21",
+      "source": "Iga Jama, p. 23, devinette n° 21",
+      "input": "Tilamafenee tumu ni teeri pieen!",
+      "reference": "Tɩlamafɛnɛɛ tumu nɩ teeri pɩɛɛn!",
+      "baseline_out": "Tilamafenee tumu ni teeri pieen!",
+      "with_mcp_out": "Tilamafenee tumu ni teeri pieen!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D22",
+      "source": "Iga Jama, p. 23, devinette n° 22",
+      "input": "Á saa n'á seli dara n'a youwa, a nyie b'á kuu a na bee!",
+      "reference": "Á saa n'á sɛlɩ dara n'a youwa, a ɲɩɛ b'á kuu a na bɛɛ!",
+      "baseline_out": "Á saa n'á seli dara n'a youwa, a nyie b'á kuu a na bee!",
+      "with_mcp_out": "Á saa n'á seli dara n'a youwa, a nyie b'á kuu a na bee!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 85.19,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 85.19,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D23",
+      "source": "Iga Jama, p. 23, devinette n° 23",
+      "input": "Nyanataali mee boli na!",
+      "reference": "Ɲanataalɩ mɛɛ boli na!",
+      "baseline_out": "Nyanataali mee boli na!",
+      "with_mcp_out": "Nyanataali mee boli na!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 77.27,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 77.27,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D24",
+      "source": "Iga Jama, p. 24, devinette n° 24",
+      "input": "Burasuu ma nenenee kali taali!",
+      "reference": "Burasʋʋ ma nɛnɛnɛɛ kalɩ taalɩ!",
+      "baseline_out": "Burasuu ma nenenee kali taali!",
+      "with_mcp_out": "Burasuu ma nenenee kali taali!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 73.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 73.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D25",
+      "source": "Iga Jama, p. 24, devinette n° 25",
+      "input": "Á you sabaa kiri i nyie jijen yire a ma, a nyie m'i tegeen dong ko nyanatabalaa buu nyie na tang a di!",
+      "reference": "Á you sabaa kiri ɩ ɲɩɛ jɩjɛn yire a ma, a ɲɩɛ m'ɩ tɛgɛɛn dɔŋ ko ɲanatabalaa bʋʋ ɲɩɛ na taŋ a di!",
+      "baseline_out": "Á you sabaa kiri i nyie jijen yire a ma, a nyie m'i tegeen dong ko nyanatabalaa buu nyie na tang a di!",
+      "with_mcp_out": "Á you sabaa kiri i nyie jijen yire a ma, a nyie m'i tegeen dong ko nyanatabalaa buu nyie na tang a di!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 70.83,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 70.83,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D26",
+      "source": "Iga Jama, p. 24, devinette n° 26",
+      "input": "Á gbiri kukuru ma nyie tama nangfuru!",
+      "reference": "Á gbiri kukuru ma ɲɩɛ tama naŋfuru!",
+      "baseline_out": "Á gbiri kukuru ma nyie tama nangfuru!",
+      "with_mcp_out": "Á gbiri kukuru ma nyie tama nangfuru!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D27",
+      "source": "Iga Jama, p. 24, devinette n° 27",
+      "input": "Á gbiri kukuru ma nyie tama nangguun!",
+      "reference": "Á gbiri kukuru ma ɲɩɛ tama naŋguun!",
+      "baseline_out": "Á gbiri kukuru ma nyie tama nangguun!",
+      "with_mcp_out": "Á gbiri kukuru ma nyie tama nangguun!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.86,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D28",
+      "source": "Iga Jama, p. 24, devinette n° 28",
+      "input": "Á gbiri kukuru ma nyie tama nang pene!",
+      "reference": "Á gbiri kukuru ma ɲɩɛ tama naŋ pɛnɛ!",
+      "baseline_out": "Á gbiri kukuru ma nyie tama nang pene!",
+      "with_mcp_out": "Á gbiri kukuru ma nyie tama nang pene!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 77.78,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 77.78,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D29",
+      "source": "Iga Jama, p. 24, devinette n° 29",
+      "input": "Sugu ngmene di jamiba saa taa!",
+      "reference": "Sʋgʋ ŋmɛnɛ di jamɩba saa taa!",
+      "baseline_out": "Sugu ngmene di jamiba saa taa!",
+      "with_mcp_out": "Sugu ngmene di jamiba saa taa!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.86,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.86,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D30",
+      "source": "Iga Jama, p. 24, devinette n° 30",
+      "input": "Sugu ngmene di kpeenteeli bagibabagi!",
+      "reference": "Sʋgʋ ŋmɛnɛ di kpɛɛnteeli bagɩbabagɩ!",
+      "baseline_out": "Sugu ngmene di kpeenteeli bagibabagi!",
+      "with_mcp_out": "Sugu ngmene di kpeenteeli bagibabagi!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 72.22,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 72.22,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D31",
+      "source": "Iga Jama, p. 24, devinette n° 31",
+      "input": "Segelee kpaa naa kini di furo!",
+      "reference": "Sɛgɛlɛɛ kpaa naa kini di furo!",
+      "baseline_out": "Segelee kpaa naa kini di furo!",
+      "with_mcp_out": "Segelee kpaa naa kini di furo!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D32",
+      "source": "Iga Jama, p. 24, devinette n° 32",
+      "input": "Suo buu taa ma tong faakiri di, sioroo ti a ka koo di!",
+      "reference": "Sʋɔ bʋʋ taa ma tɔŋ faakiri di, sɩɔrɔɔ ti a ka kɔɔ di!",
+      "baseline_out": "Suo buu taa ma tong faakiri di, sioroo ti a ka koo di!",
+      "with_mcp_out": "Suo buu taa ma tong faakiri di, sioroo ti a ka koo di!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.47,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.47,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D33",
+      "source": "Iga Jama, p. 24, devinette n° 33",
+      "input": "Suu buu d'a m'i you, suu buu d'a m'i you!",
+      "reference": "Sʋʋ bʋʋ d'a m'ɩ you, sʋʋ bʋʋ d'a m'ɩ you!",
+      "baseline_out": "Suu buu d'a m'i you, suu buu d'a m'i you!",
+      "with_mcp_out": "Suu buu d'a m'i you, suu buu d'a m'i you!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.61,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.61,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D34",
+      "source": "Iga Jama, p. 24, devinette n° 34",
+      "input": "Nyaakele you wuori doo!",
+      "reference": "Ɲaakɛlɛ you wʋɔrɩ dɔɔ!",
+      "baseline_out": "Nyaakele you wuori doo!",
+      "with_mcp_out": "Nyaakele you wuori doo!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 59.09,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 59.09,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D35",
+      "source": "Iga Jama, p. 25, devinette n° 35",
+      "input": "Yelejoo tugololi buo bing duo kaa, buu wii ma sibe je a nyime ta ko!",
+      "reference": "Yɛlɛjɔɔ tugololi bʋɔ biŋ dʋɔ kaa, bʋʋ wɩɩ ma sɩbɛ jɛ a ɲɩmɛ ta ko!",
+      "baseline_out": "Yelejoo tugololi buo bing duo kaa, buu wii ma sibe je a nyime ta ko!",
+      "with_mcp_out": "Yelejoo tugololi buo bing duo kaa, buu wii ma sibe je a nyime ta ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 68.18,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 68.18,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D36",
+      "source": "Iga Jama, p. 25, devinette n° 36",
+      "input": "Yelejoo barikee buo tumu duo kaa, buu wii ma kari je a nyime di ko!",
+      "reference": "Yɛlɛjɔɔ barɩkɛɛ bʋɔ tumu dʋɔ kaa, bʋʋ wɩɩ ma karɩ jɛ a ɲɩmɛ di ko!",
+      "baseline_out": "Yelejoo barikee buo tumu duo kaa, buu wii ma kari je a nyime di ko!",
+      "with_mcp_out": "Yelejoo barikee buo tumu duo kaa, buu wii ma kari je a nyime di ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 68.18,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 68.18,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D37",
+      "source": "Iga Jama, p. 25, devinette n° 37",
+      "input": "Jiri wiri Jirisoro mani tira!",
+      "reference": "Jiri wiri Jirisɔrɔ manɩ tɩra!",
+      "baseline_out": "Jiri wiri Jirisoro mani tira!",
+      "with_mcp_out": "Jiri wiri Jirisoro mani tira!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.21,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.21,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D38",
+      "source": "Iga Jama, p. 25, devinette n° 38",
+      "input": "Kuru mani bie nyie you boo saami!",
+      "reference": "Kʋrʋ manɩ bɩɛ ɲɩɛ you bɔɔ saamɩ!",
+      "baseline_out": "Kuru mani bie nyie you boo saami!",
+      "with_mcp_out": "Kuru mani bie nyie you boo saami!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 62.5,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 62.5,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D39",
+      "source": "Iga Jama, p. 25, devinette n° 39",
+      "input": "Juu bene wuo!",
+      "reference": "Juu bɛnɛ wʋɔ!",
+      "baseline_out": "Juu bene wuo!",
+      "with_mcp_out": "Juu bene wuo!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 69.23,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 69.23,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D40",
+      "source": "Iga Jama, p. 25, devinette n° 40",
+      "input": "Mugu tebee turu saraa!",
+      "reference": "Mugu tɛbɛɛ turu saraa!",
+      "baseline_out": "Mugu tebee turu saraa!",
+      "with_mcp_out": "Mugu tebee turu saraa!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.36,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.36,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D41",
+      "source": "Iga Jama, p. 25, devinette n° 41",
+      "input": "Tala ma segele tumu ni teeri fien!",
+      "reference": "Tala ma sɛgɛlɛ tumu nɩ teeri fɩɛn!",
+      "baseline_out": "Tala ma segele tumu ni teeri fien!",
+      "with_mcp_out": "Tala ma segele tumu ni teeri fien!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 82.35,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 82.35,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D42",
+      "source": "Iga Jama, p. 25, devinette n° 42",
+      "input": "Nyaa buu tiee a'a dige bii ko a nyie ni boo!",
+      "reference": "Ɲaa bʋʋ tɩɛɛ a'a dige bii ko a ɲɩɛ nɩ bɔɔ!",
+      "baseline_out": "Nyaa buu tiee a'a dige bii ko a nyie ni boo!",
+      "with_mcp_out": "Nyaa buu tiee a'a dige bii ko a nyie ni boo!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D43",
+      "source": "Iga Jama, p. 25, devinette n° 43",
+      "input": "Sung buu n'a ka gbaa ya, tuon ma saa ko, n'a tabi, tuon ma saa ko, n'a you n'a nama tuon nyie saa!",
+      "reference": "Suŋ bʋʋ n'a ka gbaa ya, tuon ma saa ko, n'a tabɩ, tuon ma saa ko, n'a you n'a nama tuon ɲɩɛ saa!",
+      "baseline_out": "Sung buu n'a ka gbaa ya, tuon ma saa ko, n'a tabi, tuon ma saa ko, n'a you n'a nama tuon nyie saa!",
+      "with_mcp_out": "Sung buu n'a ka gbaa ya, tuon ma saa ko, n'a tabi, tuon ma saa ko, n'a you n'a nama tuon nyie saa!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 90.62,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 90.62,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D44",
+      "source": "Iga Jama, p. 25, devinette n° 44",
+      "input": "Diri na, suo tumu duo kaa!",
+      "reference": "Diri na, suo tumu dʋɔ kaa!",
+      "baseline_out": "Diri na, suo tumu duo kaa!",
+      "with_mcp_out": "Diri na, suo tumu duo kaa!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 92.31,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 92.31,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D45",
+      "source": "Iga Jama, p. 25, devinette n° 45",
+      "input": "Dakibi kiri pine bi!",
+      "reference": "Dakɩbɩ kiri pine bi!",
+      "baseline_out": "Dakibi kiri pine bi!",
+      "with_mcp_out": "Dakibi kiri pine bi!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 90.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 90.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D46",
+      "source": "Iga Jama, p. 26, devinette n° 46",
+      "input": "Á kou a nima bee i nyie ni kpaa á nyie saa ni wa i ka bee i nyie baa!",
+      "reference": "Á kou a nɩma bɛɛ ɩ ɲɩɛ nɩ kpaa á ɲɩɛ saa nɩ wa ɩ ka bɛɛ ɩ ɲɩɛ baa!",
+      "baseline_out": "Á kou a nima bee i nyie ni kpaa á nyie saa ni wa i ka bee i nyie baa!",
+      "with_mcp_out": "Á kou a nima bee i nyie ni kpaa á nyie saa ni wa i ka bee i nyie baa!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 66.67,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D46bis",
+      "source": "Iga Jama, p. 26, devinette n° 46bis",
+      "input": "Agi tiee yelejolowie nka dudu ma ti a na ko!",
+      "reference": "Agɩ tɩɛɛ yɛlɛjɔlɔwie nka dʋdʋ ma ti a na ko!",
+      "baseline_out": "Agi tiee yelejolowie nka dudu ma ti a na ko!",
+      "with_mcp_out": "Agi tiee yelejolowie nka dudu ma ti a na ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 77.27,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 77.27,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D47",
+      "source": "Iga Jama, p. 26, devinette n° 47",
+      "input": "Á'a 'you bee dee ko, á nyunu nyie m'i ti á biri na ko!",
+      "reference": "Á'a 'you bɛɛ dɛɛ ko, á ɲʋnʋ ɲɩɛ m'ɩ ti á biri na ko!",
+      "baseline_out": "Á'a 'you bee dee ko, á nyunu nyie m'i ti á biri na ko!",
+      "with_mcp_out": "Á'a 'you bee dee ko, á nyunu nyie m'i ti á biri na ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 75.0,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D48",
+      "source": "Iga Jama, p. 26, devinette n° 48",
+      "input": "Á suo tumaa a ka biri nyie ma jie ko!",
+      "reference": "Á suo tumaa a ka biri ɲɩɛ ma jɩɛ ko!",
+      "baseline_out": "Á suo tumaa a ka biri nyie ma jie ko!",
+      "with_mcp_out": "Á suo tumaa a ka biri nyie ma jie ko!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 83.33,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D49",
+      "source": "Iga Jama, p. 26, devinette n° 49",
+      "input": "Kali na digi bii jiing, Kalisoro nyie boo jiing!",
+      "reference": "Kalɩ na digi bii jiiŋ, Kalɩsɔrɔ ɲɩɛ bɔɔ jiiŋ!",
+      "baseline_out": "Kali na digi bii jiing, Kalisoro nyie boo jiing!",
+      "with_mcp_out": "Kali na digi bii jiing, Kalisoro nyie boo jiing!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 68.89,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 68.89,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D50",
+      "source": "Iga Jama, p. 26, devinette n° 50",
+      "input": "Sasami daali nyami ni ka kpenee song!",
+      "reference": "Sasamɩ daalɩ ɲamɩ nɩ ka kpɛnɛɛ sɔŋ!",
+      "baseline_out": "Sasami daali nyami ni ka kpenee song!",
+      "with_mcp_out": "Sasami daali nyami ni ka kpenee song!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 65.71,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 65.71,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "letters",
+      "id": "D51",
+      "source": "Iga Jama, p. 26, devinette n° 51",
+      "input": "Ma wii naasini kpaa n'a ka kibe taali!",
+      "reference": "Ma wɩɩ naasini kpaa n'a ka kɩbɛ taalɩ!",
+      "baseline_out": "Ma wii naasini kpaa n'a ka kibe taali!",
+      "with_mcp_out": "Ma wii naasini kpaa n'a ka kibe taali!",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 86.84,
+        "exact": false,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 86.84,
+        "exact": false,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T1",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sa'",
+      "reference": "sá",
+      "baseline_out": "sa'",
+      "with_mcp_out": "sá",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 0.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T2",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sa`",
+      "reference": "sà",
+      "baseline_out": "sa`",
+      "with_mcp_out": "sà",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 0.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T3",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sa`-",
+      "reference": "sàà",
+      "baseline_out": "sa`-",
+      "with_mcp_out": "sàà",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 0.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T4",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sa'-`",
+      "reference": "sáà",
+      "baseline_out": "sa'-`",
+      "with_mcp_out": "sáà",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 0.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T5",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "hu'-n",
+      "reference": "húún",
+      "baseline_out": "hu'-n",
+      "with_mcp_out": "húún",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 25.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T6",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sa`a",
+      "reference": "sàa",
+      "baseline_out": "sa`a",
+      "with_mcp_out": "sàa",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 33.33,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T7",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sa’",
+      "reference": "sá",
+      "baseline_out": "sa’",
+      "with_mcp_out": "sá",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 0.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T8",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "n'a",
+      "reference": "n'a",
+      "baseline_out": "n'a",
+      "with_mcp_out": "n'a",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T9",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "SA'`",
+      "reference": "sà",
+      "baseline_out": "SA'`",
+      "with_mcp_out": "sà",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 0.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T10",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "sá",
+      "reference": "sá",
+      "baseline_out": "sá",
+      "with_mcp_out": "sá",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T11",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "ɛ'",
+      "reference": "ɛ́",
+      "baseline_out": "ɛ'",
+      "with_mcp_out": "ɛ́",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 50.0,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    },
+    {
+      "task": "tones",
+      "id": "T12",
+      "source": "DANÈ packages/konabere/test/konabere.test.ts",
+      "input": "  saa   ɩ  ma ",
+      "reference": "saa ɩ ma",
+      "baseline_out": "  saa   ɩ  ma ",
+      "with_mcp_out": "saa ɩ ma",
+      "mcp_calls": 1,
+      "baseline": {
+        "char_accuracy": 62.5,
+        "exact": false,
+        "valid": false
+      },
+      "with_mcp": {
+        "char_accuracy": 100.0,
+        "exact": true,
+        "valid": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "_source": "Copied from DANÈ (github.com/kontere-tienou/dane): packages/konabere/test/cas-ecriture.ts and test/konabere.test.ts. These are test forms for the mechanics of the convention, not claims about the real tones of words. Keep in sync with DANÈ.",
+  "valid_forms": [
+    "saa",
+    "sàà",
+    "sáa",
+    "sàa",
+    "húún",
+    "ŋmɛ́nɩ",
+    "gbànáá",
+    "kpàrɩ",
+    "wʋ̌rʋ̀",
+    "n'a",
+    "saa ɩ ma",
+    "ɲaa"
+  ],
+  "invalid_forms": [
+    "sac",
+    "vaa",
+    "zaa",
+    "kıgı",
+    "ś",
+    "sa-",
+    "sa`",
+    "sa'",
+    "sá̀",
+    "saa  ma",
+    " saa",
+    "sáa",
+    "Saa",
+    "sãa"
+  ],
+  "input_shortcuts": [
+    [
+      "sa'",
+      "sá"
+    ],
+    [
+      "sa`",
+      "sà"
+    ],
+    [
+      "sa`-",
+      "sàà"
+    ],
+    [
+      "sa'-`",
+      "sáà"
+    ],
+    [
+      "hu'-n",
+      "húún"
+    ],
+    [
+      "sa`a",
+      "sàa"
+    ],
+    [
+      "sa’",
+      "sá"
+    ],
+    [
+      "n'a",
+      "n'a"
+    ],
+    [
+      "SA'`",
+      "sà"
+    ],
+    [
+      "sá",
+      "sá"
+    ],
+    [
+      "ɛ'",
+      "ɛ́"
+    ],
+    [
+      "  saa   ɩ  ma ",
+      "saa ɩ ma"
+    ]
+  ]
+}

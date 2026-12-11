@@ -1,58 +1,41 @@
 {
   "language": "konabere",
-  "display_name": "Konabéré (Kunnabere)",
+  "display_name": "Konabéré (Kʋnabɩrɩ)",
+  "source": "Convention DANÈ (github.com/kontere-tienou/dane, packages/konabere, ADR 0003), d'après C. Boone, Proposition d'orthographe konabéré (SIL, 2021) et Boone 2016. Les cas de test sont partagés avec DANÈ (tests/data/dane_cases.json).",
   "alphabet": [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e",
-    "ɛ",
-    "f",
-    "g",
-    "gb",
-    "h",
-    "i",
-    "j",
-    "k",
-    "kp",
-    "l",
-    "m",
-    "n",
-    "ɲ",
-    "ŋ",
-    "o",
-    "ɔ",
-    "p",
-    "r",
-    "s",
-    "t",
-    "u",
-    "v",
-    "w",
-    "y",
-    "z"
+    "a", "b", "d", "e", "ɛ", "f", "g", "gb", "h", "i", "ɩ", "j", "k", "kp", "l", "m",
+    "n", "ɲ", "ŋ", "ŋm", "o", "ɔ", "p", "r", "s", "t", "u", "ʋ", "w", "y"
   ],
-  "vowels": ["a", "e", "ɛ", "i", "o", "ɔ", "u"],
-  "digraphs": ["gb", "kp"],
-  "allowed_diacritics": [
-    "\u0300",
-    "\u0301",
-    "\u0302",
-    "\u0303",
-    "\u0304",
-    "\u030c",
-    "\u0301",
-    "\u0300",
-    "\u0304"
-  ],
-  "ascii_fallbacks": {
-    "ny": "ɲ",
-    "ng": "ŋ",
-    "e'": "ɛ",
-    "o'": "ɔ",
-    "ɛ'": "ɛ́",
-    "ɔ'": "ɔ́"
+  "vowels": ["a", "e", "ɛ", "i", "ɩ", "o", "ɔ", "u", "ʋ"],
+  "digraphs": ["gb", "kp", "ŋm"],
+  "allowed_diacritics": ["́", "̀", "̌", "̂"],
+  "tone_convention": {
+    "marks": {
+      "́": "haut",
+      "̀": "bas",
+      "̌": "bas-moyen",
+      "̂": "haut-moyen"
+    },
+    "unmarked": "moyen",
+    "tone_bearing": "vowels",
+    "max_marks_per_vowel": 1
   },
+  "input_shortcuts": {
+    "high": "'",
+    "low": "`",
+    "long": "-",
+    "apostrophe_variants": ["’", "ʼ", "‘", "´"]
+  },
+  "confusables": {
+    "ı": "ɩ",
+    "ε": "ɛ",
+    "υ": "ʋ",
+    "ƞ": "ŋ"
+  },
+  "diacritic_advice": {
+    "̃": "pas de tilde : la nasale s'écrit avec n après la voyelle (huun)",
+    "̄": "pas de trait : le ton moyen ne porte aucune marque"
+  },
+  "ascii_fallbacks": {},
   "syllable_patterns": ["V", "CV", "CVV", "CVN", "CCV"]
 }
