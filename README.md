@@ -61,6 +61,11 @@ python benchmark/tonal_benchmark.py --dry-run    # outils seuls, sans LLM
 Le mode `--dry-run` ne simule pas de réponse : il compare l'entrée brute à la sortie de
 `normalize_orthography`. Les résultats vont dans `benchmark/results/`.
 
+Avec une clé gratuite, le script reste sous le quota : au plus 12 appels Gemini par minute
+(`--rpm`), attente du délai demandé par Google après une erreur 429 (`--max-retries`), et
+résultats enregistrés après chaque cas. Si le quota du jour est épuisé, relancez la même
+commande plus tard avec `--resume`. Le modèle se change avec `--model`.
+
 ## Ajouter une langue
 
 Un fichier `rules/<langue>.json` (voir `rules/lang.json`) : alphabet, voyelles, digraphes,

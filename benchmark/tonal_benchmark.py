@@ -14,15 +14,23 @@ Score déterministe : précision par caractère (distance d'édition), forme
 exacte, et validité selon validate_characters.
 
     python -m src.server                         # terminal 1
+    GEMINI_API_KEY=... python benchmark/tonal_benchmark.py --task tones
     GEMINI_API_KEY=... python benchmark/tonal_benchmark.py --limit 40
     python benchmark/tonal_benchmark.py --dry-run   # outils seuls, sans LLM
+
+Quota gratuit Gemini : le script espace ses appels (--rpm, 12 par minute par
+défaut), attend le délai demandé par Google en cas d'erreur 429, et enregistre
+les résultats après chaque cas. Si le quota du jour est épuisé, il s'arrête
+proprement ; relancez plus tard avec --resume pour reprendre où il s'était arrêté.
 """
 import argparse
 import asyncio
 import csv
 import json
 import os
+import re
 import sys
+import time
 import unicodedata
 from pathlib import Path
 from typing import Any
@@ -41,6 +49,7 @@ LANGUAGE = "konabere"
 IGA_JAMA = ROOT_DIR / "benchmark" / "data" / "iga-jama-proverbes-devinettes.tsv"
 DANE_CASES = ROOT_DIR / "tests" / "data" / "dane_cases.json"
 RESULTS_DIR = ROOT_DIR / "benchmark" / "results"
+DEFAULT_RPM = float(os.getenv("BENCHMARK_RPM", "12"))
 
 ASCII_MAP = {
     "ɩ": "i", "Ɩ": "I", "ʋ": "u", "Ʋ": "U", "ɛ": "e", "Ɛ": "E", "ɔ": "o", "Ɔ": "O",
@@ -177,10 +186,64 @@ def _mcp_tools_to_gemini_declarations(mcp_tools: list[Any]) -> list[Any]:
     return [types.Tool(function_declarations=declarations)]
 
 
-async def run_without_mcp(client: Any, model: str, case: dict[str, str]) -> tuple[str, int]:
+class DailyQuotaExhausted(RuntimeError):
+    """Le quota quotidien de l'API est épuisé : inutile d'attendre, il faut reprendre plus tard."""
+
+
+class GeminiCaller:
+    """Espace les appels generate_content (requêtes/minute) et réessaie sur 429/5xx."""
+
+    def __init__(self, client: Any, rpm: float, max_retries: int) -> None:
+        self.client = client
+        self.min_interval = 60.0 / rpm if rpm > 0 else 0.0
+        self.max_retries = max_retries
+        self._last_call = 0.0
+        self.calls = 0
+
+    async def _pace(self) -> None:
+        wait = self._last_call + self.min_interval - time.monotonic()
+        if wait > 0:
+            await asyncio.sleep(wait)
+        self._last_call = time.monotonic()
+
+    @staticmethod
+    def _retry_delay(err: Exception) -> float | None:
+        """Délai demandé par Google (RetryInfo.retryDelay, ex. "37s"), s'il est donné."""
+        match = re.search(r"retryDelay['\"]?\s*[:=]\s*['\"]?(\d+(?:\.\d+)?)s", str(getattr(err, "details", "")) + str(err))
+        return float(match.group(1)) if match else None
+
+    @staticmethod
+    def _is_daily_quota(err: Exception) -> bool:
+        text = str(getattr(err, "details", "")) + str(err)
+        return bool(re.search(r"PerDay", text))
+
+    async def generate(self, **kwargs: Any) -> Any:
+        from google.genai import errors
+
+        attempt = 0
+        while True:
+            await self._pace()
+            try:
+                self.calls += 1
+                return await self.client.aio.models.generate_content(**kwargs)
+            except errors.APIError as err:
+                code = getattr(err, "code", None)
+                if code == 429 and self._is_daily_quota(err):
+                    raise DailyQuotaExhausted(str(err)) from err
+                if code not in (429, 500, 502, 503, 504) or attempt >= self.max_retries:
+                    raise
+                attempt += 1
+                delay = self._retry_delay(err) or min(60.0, 5.0 * 2 ** (attempt - 1))
+                delay += 1.0
+                print(f"  ! {code} {getattr(err, 'status', '')} : pause de {delay:.0f} s "
+                      f"(tentative {attempt}/{self.max_retries})", flush=True)
+                await asyncio.sleep(delay)
+
+
+async def run_without_mcp(caller: GeminiCaller, model: str, case: dict[str, str]) -> tuple[str, int]:
     from google.genai import types
 
-    response = await client.aio.models.generate_content(
+    response = await caller.generate(
         model=model,
         contents=f"{case['instruction']}\nInput: {case['input']}",
         config=types.GenerateContentConfig(temperature=0.0),
@@ -189,7 +252,7 @@ async def run_without_mcp(client: Any, model: str, case: dict[str, str]) -> tupl
 
 
 async def run_with_mcp(
-    genai_client: Any, mcp_client: Client, gemini_tools: list[Any], model: str, case: dict[str, str]
+    caller: GeminiCaller, mcp_client: Client, gemini_tools: list[Any], model: str, case: dict[str, str]
 ) -> tuple[str, int]:
     from google.genai import types
 
@@ -202,7 +265,7 @@ async def run_with_mcp(
     ]
     response = None
     for _ in range(6):
-        response = await genai_client.aio.models.generate_content(
+        response = await caller.generate(
             model=model,
             contents=contents,
             config=types.GenerateContentConfig(
@@ -265,6 +328,12 @@ async def main() -> None:
     parser.add_argument("--mcp-url", default=MCP_URL, help="Point d'accès MCP (Streamable HTTP).")
     parser.add_argument("--limit", type=int, default=None, help="Nombre de phrases Iga Jama.")
     parser.add_argument("--task", choices=["letters", "tones", "all"], default="all")
+    parser.add_argument("--rpm", type=float, default=DEFAULT_RPM,
+                        help="Appels Gemini maximum par minute (quota gratuit : 15). 0 = sans pause.")
+    parser.add_argument("--max-retries", type=int, default=6,
+                        help="Nouvelles tentatives par appel après une erreur 429 ou 5xx.")
+    parser.add_argument("--resume", action="store_true",
+                        help="Reprendre : garder les cas déjà enregistrés pour ce modèle et faire les autres.")
     args = parser.parse_args()
 
     cases: list[dict[str, str]] = []
@@ -274,6 +343,7 @@ async def main() -> None:
         cases += load_tone_cases()
 
     genai_client = None
+    caller = None
     if not args.dry_run:
         api_key = os.getenv("GEMINI_API_KEY")
         if not api_key:
@@ -281,24 +351,58 @@ async def main() -> None:
         from google import genai
 
         genai_client = genai.Client(api_key=api_key)
+        caller = GeminiCaller(genai_client, args.rpm, args.max_retries)
+
+    mode_label = "dry-run (no LLM)" if args.dry_run else args.model
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    out_path = RESULTS_DIR / ("dry_run_results.json" if args.dry_run else "latest_results.json")
 
     rows: list[dict[str, Any]] = []
+    if args.resume and out_path.exists():
+        previous = json.loads(out_path.read_text(encoding="utf-8"))
+        if previous.get("mode") == mode_label:
+            wanted = {(c["task"], c["id"]) for c in cases}
+            rows = [r for r in previous.get("rows", []) if (r["task"], r["id"]) in wanted]
+            print(f"Reprise : {len(rows)} cas déjà faits dans {out_path.name}")
+        else:
+            print(f"Reprise ignorée : {out_path.name} contient un autre modèle ({previous.get('mode')}).")
+    done = {(r["task"], r["id"]) for r in rows}
+
+    def save(complete: bool) -> dict[str, Any]:
+        summary = {t: _summary(rows, t) for t in ("letters", "tones") if _summary(rows, t)}
+        out_path.write_text(
+            json.dumps({"mode": mode_label, "complete": complete, "cases_planned": len(cases),
+                        "summary": summary, "rows": rows}, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        return summary
+
+    stopped: str | None = None
     async with Client(args.mcp_url) as mcp_client:
         gemini_tools = None
         if genai_client is not None:
             gemini_tools = _mcp_tools_to_gemini_declarations(await mcp_client.list_tools())
-        mode_label = "dry-run (no LLM)" if args.dry_run else args.model
-        print(f"Connected to {args.mcp_url} | {len(cases)} cases | mode={mode_label}\n")
+        print(f"Connected to {args.mcp_url} | {len(cases)} cases | mode={mode_label}"
+              + (f" | max {args.rpm:g} calls/min" if caller and args.rpm > 0 else "") + "\n")
 
         for case in cases:
-            if genai_client is None:
-                base_out, _ = case["input"], 0
-                mcp_out, calls = await run_tools_only(mcp_client, case)
-            else:
-                base_out, _ = await run_without_mcp(genai_client, args.model, case)
-                mcp_out, calls = await run_with_mcp(
-                    genai_client, mcp_client, gemini_tools, args.model, case
-                )
+            if (case["task"], case["id"]) in done:
+                continue
+            try:
+                if caller is None:
+                    base_out, _ = case["input"], 0
+                    mcp_out, calls = await run_tools_only(mcp_client, case)
+                else:
+                    base_out, _ = await run_without_mcp(caller, args.model, case)
+                    mcp_out, calls = await run_with_mcp(
+                        caller, mcp_client, gemini_tools, args.model, case
+                    )
+            except DailyQuotaExhausted:
+                stopped = "quota quotidien Gemini épuisé"
+                break
+            except Exception as err:  # noqa: BLE001 - on garde les cas déjà faits
+                stopped = f"{type(err).__name__}: {str(err)[:300]}"
+                break
             row = {
                 "task": case["task"], "id": case["id"], "source": case["source"],
                 "input": case["input"], "reference": case["reference"],
@@ -306,10 +410,14 @@ async def main() -> None:
                 "baseline": score_output(case, base_out), "with_mcp": score_output(case, mcp_out),
             }
             rows.append(row)
+            save(complete=False)
             print(f"{row['id']:<6} {row['task']:<7} base {row['baseline']['char_accuracy']:>6.1f}% "
                   f"| mcp {row['with_mcp']['char_accuracy']:>6.1f}% | calls {calls}")
 
-    summary = {t: _summary(rows, t) for t in ("letters", "tones") if _summary(rows, t)}
+    summary = save(complete=stopped is None)
+    if stopped:
+        print(f"\nArrêt après {len(rows)}/{len(cases)} cas : {stopped}")
+        print("Les cas faits sont enregistrés. Relancez la même commande avec --resume pour continuer.")
     baseline_label = "raw input" if args.dry_run else "LLM without MCP"
     mcp_label = "tools only" if args.dry_run else "LLM with MCP"
     print(f"\nSummary ({baseline_label} → {mcp_label}):")
@@ -318,13 +426,9 @@ async def main() -> None:
               f"{s['char_accuracy']['with_mcp']}% | exact {s['exact']['baseline']}% → "
               f"{s['exact']['with_mcp']}% | valid {s['valid']['baseline']}% → {s['valid']['with_mcp']}%")
 
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = RESULTS_DIR / ("dry_run_results.json" if args.dry_run else "latest_results.json")
-    out_path.write_text(
-        json.dumps({"mode": mode_label, "summary": summary, "rows": rows}, indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
     print(f"\nSaved detailed results to {out_path}")
+    if stopped:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
